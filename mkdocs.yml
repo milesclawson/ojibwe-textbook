@@ -1,0 +1,105 @@
+site_name: Ojibwemowin — Beginning Ojibwe Language
+site_description: A high school introductory Ojibwe language course with cultural context from AIS 112
+site_author: Ojibwe Language Program
+docs_dir: docs
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - toc.follow
+    - content.tabs.link
+  icon:
+    repo: fontawesome/brands/github
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Course Description: course-description.md
+  - Pronunciation Guide: pronunciation.md
+  - Chapters:
+    - Overview: chapters/index.md
+    - "Chapter 1 — Aaniin (Greetings & Identity)":
+      - Content: chapters/01-aaniin/index.md
+      - Quiz: chapters/01-aaniin/quiz.md
+    - "Chapter 2 — Akiing (Numbers, Colors & Animate-Inanimate)":
+      - Content: chapters/02-akiing/index.md
+      - Quiz: chapters/02-akiing/quiz.md
+    - "Chapter 3 — Bimaadizi (Daily Life & Action Verbs)":
+      - Content: chapters/03-bimaadizi/index.md
+      - Quiz: chapters/03-bimaadizi/quiz.md
+    - "Chapter 4 — Indoodemen (Body, Health & Relationships)":
+      - Content: chapters/04-indoodemen/index.md
+      - Quiz: chapters/04-indoodemen/quiz.md
+    - "Chapter 5 — Anishinaabe-Bimaadiziwin (Seven Grandfather Teachings)":
+      - Content: chapters/05-anishinaabe-bimaadiziwin/index.md
+      - Quiz: chapters/05-anishinaabe-bimaadiziwin/quiz.md
+    - "Chapter 6 — Giizis (Seasons, Sky & Time)":
+      - Content: chapters/06-giizis/index.md
+      - Quiz: chapters/06-giizis/quiz.md
+    - "Chapter 7 — Mino-bimaatisiiwin (Story & Ceremony)":
+      - Content: chapters/07-mino-bimaatisiiwin/index.md
+      - Quiz: chapters/07-mino-bimaatisiiwin/quiz.md
+    - "Chapter 8 — Aki (Land, Treaties & Sovereignty)":
+      - Content: chapters/08-aki/index.md
+      - Quiz: chapters/08-aki/quiz.md
+  - Exams:
+    - Overview: exams/index.md
+    - Mid-Year Exam (Chs 1–4): exams/midyear.md
+    - End-of-Year Exam (Chs 5–8): exams/endofyear.md
+    - ACTFL Proficiency Scale: exams/actfl.md
+  - Games:
+    - Hub: games/index.md
+    - Word Match: games/word-match.md
+    - Number Rain: games/number-rain.md
+    - Flashcard Drill: games/flashcard-drill.md
+    - Sentence Scramble: games/sentence-scramble.md
+    - Dodem Defense: games/dodem-defense.md
+    - Verb Builder: games/verb-builder.md
+  - Glossary: glossary.md
+  - Resources: resources.md
+  - About: about.md
