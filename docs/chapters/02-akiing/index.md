@@ -108,7 +108,7 @@ This is one of the most important concepts in Ojibwe grammar and one of the most
 | Category | Examples | Ojibwe |
 |----------|----------|--------|
 | **People** | man, woman, child, elder | inini, ikwe, abinoojinh, akiwenzii |
-| **Animals** | bear, eagle, deer | makwa, migizi, waabishkizi |
+| **Animals** | bear, eagle, deer | makwa, migizi, waawaashkeshi |
 | **Trees & plants** | birch, cedar, wild rice | wiigiwaasiimizh, giizhik, manoomin |
 | **Sun, moon, stars** | sun, moon, star | giizis, dibik-giizis, anang |
 | **Some objects** | pipe, drum, snowshoes | opwaagan, dewe'igan, aagim |

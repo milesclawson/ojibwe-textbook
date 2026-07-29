@@ -104,3 +104,25 @@ ACTFL "Can-Do" statements for this course:
 - **Ch 3–4:** I can describe daily activities, express health, use VAI verbs in present tense, form negative sentences, identify family members.
 - **Ch 5–6:** I can use virtue vocabulary, name the Seven Teachings, describe seasons and weather, name 8+ moons.
 - **Ch 7–8:** I can use narrative vocabulary, write a simple land acknowledgment, discuss treaty rights, express future tense.
+
+---
+
+## Classroom-Validated Benchmarks (Osseo Area Schools)
+
+!!! info "Source"
+    The trimester goals below are adapted from the **Osseo Area Schools High School Ojibwe Language Curriculum** (Zoe Brown, Dustin Morrow, Opichi Brad Hagen) — a two-year, classroom-tested Ojibwe program. They're included here as a real-world cross-check on the chapter-based benchmarks above, which were not classroom-tested in the same way.
+
+Osseo's Year 1 sequence tracks closely with this course's Novice range, with more granular "can produce" / "am starting to hear" / "am starting to recognize" staging:
+
+**After Trimester 1 — I can produce:** long vowels (*aa, ii, oo, e*) and short vowels (*a, i, o*); Ojibwemowin-specific sounds; consonant clusters (*shk, shp, mb*); simple one-clause (a-form) sentences; yes/no questions using *ina*; memorized questions like *Aaniin ezhinikaazoyan?* for *niin/giin/wiin*; a short memorized introduction; what someone likes or is good at (*nitaa-*); sentences about location; basic plans or past actions; basic negatives; a handful of memorized verbs and nouns.
+
+**I am starting to hear:** the difference between yes/no and content questions; the rhythm and patterns of fluent speech.
+
+**I am starting to recognize:** word classes (noun/particle/verb); different verbs by their endings (e.g., *waabam* vs. *waabandan*); shared roots between related words (*mino-ayaa*, *minwendam*); past tense (*gii-*); future/"wants to" (*wii-*); the can/could/should/would preverb (*daa-*); plural marking (*-ag, -an*); locative marking (*-ing/-ong*).
+
+**After Trimester 2 — new additions:** multi-clause sentences (a-form and b-form); a short memorized story; multi-question conversations; time and weather descriptions (VII skills); more VAIs for familiar activities; sentences about school. Recognizing: person prefixes/suffixes for a-form and b-form (*niin, giin, wiin*); new time frames.
+
+**After Trimester 3 — new additions:** descriptions using initial change (c-form); new content questions; explanations ("the reason why," "that's how…"); connected discourse ("then…", "after…"). Recognizing: initial change; tense/modal marking on a verb with initial change; verb type on sight or hearing.
+
+This course's own Chapters 1–8 map roughly onto Osseo's Trimesters 1–2 in scope. If you're using this site to prepare for a class that follows Osseo's sequence (or a similar one), treat the milestones above as the more reliable target — they've been through an actual classroom, this course's chapter benchmarks have not.
+

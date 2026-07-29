@@ -21,6 +21,7 @@
 - **[Fond du Lac Band — See & Say Ojibwe Immersion Videos](https://www.fdlband.org/culture/ojibwemowin/audio_visual.php#outer-401sub-872)** — Stories from the 1950s revisited in 2017; captioned in Ojibwe and English.
 - **Waadookodaading Ojibwe Language Nest** — Immersion preschool in Hayward, WI; model for language revitalization.
 - **Niigaane Ojibwe School** — Red Lake, MN; full Ojibwe-medium K–8 school.
+- **Osseo Area Schools High School Ojibwe Language Curriculum** — A two-year, 288-lesson day-by-day curriculum written by Zoe Brown (UMN Ojibwe Language Sr. Teaching Specialist), Dustin Morrow (Lac Courte Oreilles Band of Ojibwe, UMN PhD candidate in Linguistics), and Opichi Brad Hagen (Bad River Ojibwe, Osseo Area Schools Ojibwe Language Instructor). Not publicly posted; shared for reference. Selected vocabulary is reused with attribution on the [Supplementary Domain Vocabulary](vocabulary-domains.md) and [Self-Assessment Tool](exams/self-assessment.md) pages of this course. See [For Teachers](for-teachers.md) if you're running an actual classroom rather than self-studying.
 
 ## Grammar and Learner References
 

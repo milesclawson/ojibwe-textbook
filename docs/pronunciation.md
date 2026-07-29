@@ -86,3 +86,11 @@ Say these aloud:
 | Ojibwe | Oh-JIB-way |
 | Nibi | NIH-bih |
 | Makwa | MAK-wah |
+
+---
+
+## Hear It From Real Speakers
+
+Every phonetic spelling on this page is an approximation written for English readers — it is not a substitute for hearing the actual sounds. The **[Ojibwe People's Dictionary](https://ojibwe.lib.umn.edu)** (Ojibwe.lib.umn.edu) has audio recordings by fluent speakers for most of its headwords: search any word from this course's glossary there and listen before you trust your own pronunciation of it.
+
+This is the same approach the Osseo Area Schools Ojibwe curriculum uses in its own lesson plans — new sound instruction is paired with "OPD Listening to Speaker Sound" activities rather than relying on written phonetics alone. Do the same here: use this page to understand the *system* (long vs. short vowels, consonant clusters), then use OPD audio to calibrate your ear to how those sounds are actually produced.

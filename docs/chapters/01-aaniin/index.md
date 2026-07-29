@@ -173,9 +173,9 @@ Ojibwe pronouns are closely tied to the verb system. Independent pronouns are us
 | Niin | I / me | Used for emphasis |
 | Giin | You | Used for emphasis |
 | Wiin | He / she / they (one) | Ojibwe has no gender distinction |
-| Niinawaa | We (exclusive — not you) | Does not include the listener |
-| Giinawaa | We (inclusive — including you) | Includes the listener |
-| Giinawaa | You all / you (plural) | Same form as inclusive "we" in some contexts |
+| Niinawind | We (exclusive — not you) | Does not include the listener |
+| Giinawind | We (inclusive — including you) | Includes the listener |
+| Giinawaa | You all / you (plural) | 2nd person plural |
 | Wiinawaa | They | |
 
 !!! note "Grammar: No Gender in Ojibwe"

@@ -92,6 +92,7 @@ nav:
     - Mid-Year Exam (Chs 1–4): exams/midyear.md
     - End-of-Year Exam (Chs 5–8): exams/endofyear.md
     - ACTFL Proficiency Scale: exams/actfl.md
+    - Self-Assessment Tool: exams/self-assessment.md
   - Games:
     - Hub: games/index.md
     - Word Match: games/word-match.md
@@ -101,5 +102,7 @@ nav:
     - Dodem Defense: games/dodem-defense.md
     - Verb Builder: games/verb-builder.md
   - Glossary: glossary.md
+  - Vocabulary Domains (Supplementary): vocabulary-domains.md
+  - For Teachers: for-teachers.md
   - Resources: resources.md
   - About: about.md

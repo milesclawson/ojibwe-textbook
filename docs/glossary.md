@@ -25,6 +25,7 @@ AN = Animate Noun | IN = Inanimate Noun | VAI = Verb Animate Intransitive | VII 
 | aki | earth / land | AN | 8 |
 | akiing | on the land (locative) | location | 8 |
 | akiwenzii | old man / elder (man) | AN | 4 |
+| ajijaak | crane (heralds spring) | AN | 6 |
 | anang | star | AN | 6 |
 | anishinaabe | a person / Anishinaabe person | AN | 1 |
 | anishinaabe-akiing | Anishinaabe lands | location | 8 |
@@ -77,7 +78,9 @@ AN = Animate Noun | IN = Inanimate Noun | VAI = Verb Animate Intransitive | VII 
 | Ojibwe | English | Type | Ch. |
 |--------|---------|------|-----|
 | gaawiin | no | particle | 1 |
+| giin | you (singular, emphatic) | pronoun | 1 |
 | gaagiigido | let him/her speak | phrase | 5 |
+| gagiigido | let them speak / let them have voice | phrase | 8 |
 | gashkadino-giizis | freezing moon | AN | 6 |
 | gichi-gami | great water / Lake Superior | AN | 8 |
 | gichi-mookomaan | American / big knives (historical) | AN | 8 |
@@ -98,6 +101,7 @@ AN = Animate Noun | IN = Inanimate Noun | VAI = Verb Animate Intransitive | VII 
 |--------|---------|------|-----|
 | inaajimo | to tell a story | VAI | 7 |
 | inaajimowin | story / oral narrative | IN | 7 |
+| ikido | he/she says / they say (evidential — hearsay marker) | VAI | 7 |
 | inaakonige | to make decisions / govern | VAI | 8 |
 | inaakonigaawin | law / decision-making system | IN | 8 |
 | indoodem | my clan | phrase | 1 |
@@ -131,10 +135,12 @@ AN = Animate Noun | IN = Inanimate Noun | VAI = Verb Animate Intransitive | VII 
 | manidoo-giizis | spirit moon (December) | AN | 6 |
 | manidoo-giizisoons | little spirit moon (January) | AN | 6 |
 | manoomin | wild rice | AN | 2 |
+| manoominikejig | those who harvest wild rice | AN (pl.) | 2 |
 | manoominike | to harvest wild rice | VAI | 8 |
 | manoominike-giizis | wild rice moon | AN | 6 |
 | mashkawaa | it freezes | VII | 6 |
 | mashkiki | medicine / plant medicine | IN | 4 |
+| mashkosiw | sage (used for cleansing, prayer) | IN | 4 |
 | mashkimod | medicine bag / bundle | IN | 4 |
 | mazina'igan | book / document | IN | 2 |
 | midaaswi | ten (10) | number | 2 |
@@ -168,15 +174,18 @@ AN = Animate Noun | IN = Inanimate Noun | VAI = Verb Animate Intransitive | VII 
 | nibi | water | AN | 6 |
 | nibwaakaawin | wisdom (Grandfather Teaching) | IN | 5 |
 | nid | hand | IN | 4 |
+| niij-anishinaabe | my fellow Anishinaabe (anyone) | phrase | 4 |
 | niimi'idiwin | powwow / dance gathering | IN | 7 |
 | niin | I / me | pronoun | 1 |
-| niinawaa | we (exclusive) | pronoun | 1 |
+| niinawind | we (exclusive — not you) | pronoun | 1 |
+| giinawind | we (inclusive — including you) | pronoun | 1 |
 | ningaabiianong | west | direction | 6 |
 | ningashi | my mother | kin term | 4 |
 | ningodwaak | one hundred (100) | number | 2 |
 | nindede | my father | kin term | 4 |
 | nindei' | my heart | phrase | 4 |
 | nindoonjibaa | I am from | phrase | 1 |
+| nindawemaagan | my sibling / relative | kin term | 4 |
 | niswi | three (3) | number | 2 |
 | niiwin | four (4) | number | 2 |
 | niizh | two (2) | number | 2 |
@@ -197,6 +206,7 @@ AN = Animate Noun | IN = Inanimate Noun | VAI = Verb Animate Intransitive | VII 
 | ode'imini-giizis | strawberry moon (June) | AN | 6 |
 | ogimaa | chief / leader | AN | 8 |
 | ogimaawin | leadership / governance | IN | 8 |
+| odaapin | he/she accepts / receives (ceremony of acceptance) | VAI | 7 |
 | onaabani-giizis | crust on snow moon (March) | AN | 6 |
 | onaagoshi | evening | time | 6 |
 | opwaagan | pipe | AN | 7 |
@@ -210,7 +220,7 @@ AN = Animate Noun | IN = Inanimate Noun | VAI = Verb Animate Intransitive | VII 
 |--------|---------|------|-----|
 | waabanong | east | direction | 6 |
 | waabishkaa / waabishkan | it is white (AN/IN) | VAI/VII | 2 |
-| waabishkizi | deer | AN | 2 |
+| waawaashkeshi | deer | AN | 2 |
 | waaban | dawn / early morning | time | 3 |
 | waakaa'igan | house / building | IN | 3 |
 | wiidookodaadimin | let us help one another | phrase | 7 |
@@ -227,6 +237,7 @@ AN = Animate Noun | IN = Inanimate Noun | VAI = Verb Animate Intransitive | VII 
 | zaagaa'igan | lake | AN | 8 |
 | zaagibagaa-giizis | budding moon (May) | AN | 6 |
 | zhiigan | nose | IN | 4 |
+| zhiishigwan | rattlesnake root (used as a fever reducer) | IN | 4 |
 | zhaangaswi | nine (9) | number | 2 |
 | zhaawanong | south | direction | 6 |
 | ziibi | river | AN | 8 |
