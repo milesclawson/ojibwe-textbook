@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ziigwan, niibino, dagwaagin, biboon — Ojibwemowin</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Georgia',serif;background:#f4faf8;color:#1a1008;line-height:1.65}
+.gn-header{background:#00695C;color:#fff;padding:28px 20px 22px;text-align:center}
+.gn-header .subtitle{font-size:.95rem;opacity:.85;margin-top:6px;font-style:italic}
+.gn-header h1{font-size:1.7rem;font-weight:bold;letter-spacing:.5px}
+.gn-header .meta{font-size:.82rem;opacity:.7;margin-top:4px}
+.container{max-width:860px;margin:0 auto;padding:0 16px 60px}
+.opening{background:white;border-left:5px solid #00695C;border-radius:0 8px 8px 0;
+  padding:22px 24px;margin:32px 0 24px;font-size:1.05rem;color:#2d1800;
+  box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.opening .label{font-size:.78rem;text-transform:uppercase;letter-spacing:1.5px;
+  color:#00695C;font-weight:bold;margin-bottom:8px}
+.panel{background:white;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.08);
+  margin:22px 0;overflow:hidden}
+.panel-img{width:100%;display:block;background:#e8d0b0}
+.panel-caption{padding:18px 22px 20px}
+.panel-num{display:inline-block;background:#00695C;color:white;width:28px;height:28px;
+  border-radius:50%;text-align:center;line-height:28px;font-size:.8rem;font-weight:bold;
+  margin-right:10px;flex-shrink:0}
+.panel-top{display:flex;align-items:center;margin-bottom:10px}
+.panel-top-title{font-weight:bold;font-size:1rem;color:#00695C}
+.panel-text{font-size:.97rem;color:#2d1800;line-height:1.7}
+/* ── Native word chip ── */
+.nw{
+  font-weight:bold;color:#00695C;font-size:1.05em;
+  cursor:pointer;border-bottom:2px dotted #00695C;
+  position:relative;white-space:nowrap;display:inline-block;
+}
+.nw::after{content:"🔊";font-size:.7em;margin-left:3px;opacity:.6;vertical-align:super}
+/* ── Pronunciation popup ── */
+.pron-popup{
+  display:none;position:absolute;bottom:calc(100% + 8px);left:50%;
+  transform:translateX(-50%);z-index:999;
+  background:#1a1008;color:#fff;border-radius:10px;
+  padding:12px 14px;min-width:220px;max-width:320px;
+  box-shadow:0 4px 20px rgba(0,0,0,.45);
+  font-family:Georgia,serif;
+}
+.pron-popup.open{display:block}
+.pron-popup .pw{font-size:1.15rem;font-weight:bold;color:#FFD580;margin-bottom:4px}
+.pron-popup .pp{font-size:.85rem;color:#d0c090;font-style:italic;margin-bottom:2px}
+.pron-popup .pp::before{content:"/ ";opacity:.6}
+.pron-popup .pp::after{content:" /";opacity:.6}
+.pron-popup .pg{font-size:.82rem;color:#b0a090;margin-bottom:10px}
+.pron-popup .pbtns{display:flex;gap:7px;flex-wrap:wrap}
+.pron-popup .pbtn{
+  border:none;border-radius:6px;padding:5px 10px;cursor:pointer;
+  font-size:.78rem;font-weight:bold;display:flex;align-items:center;gap:4px;
+}
+.pron-popup .pbtn-tts{background:#FF8C00;color:#fff}
+.pron-popup .pbtn-tts:hover{background:#e07800}
+.pron-popup .pbtn-dict{background:#2a6aaa;color:#fff;text-decoration:none}
+.pron-popup .pbtn-dict:hover{background:#1a5080}
+.pron-popup .pnote{font-size:.72rem;color:#908070;margin-top:8px}
+/* caret */
+.pron-popup::after{
+  content:"";position:absolute;top:100%;left:50%;transform:translateX(-50%);
+  border:8px solid transparent;border-top-color:#1a1008;
+}
+.section-head{margin:36px 0 12px;padding-bottom:6px;border-bottom:2px solid #00695C;
+  font-size:1.15rem;font-weight:bold;color:#00695C;text-transform:uppercase;letter-spacing:.5px}
+.teaching-table{width:100%;border-collapse:collapse;margin-bottom:16px;background:white;
+  border-radius:8px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.07)}
+.teaching-table th{background:#00695C;color:white;padding:10px 14px;text-align:left;font-size:.88rem}
+.teaching-table td{padding:10px 14px;border-bottom:1px solid #ede6d6;font-size:.93rem;vertical-align:top}
+.teaching-table tr:last-child td{border-bottom:none}
+.teaching-table tr:nth-child(even) td{background:#faf7f1}
+.phrase-card{background:white;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,.07);
+  margin:10px 0;padding:14px 18px;display:grid;grid-template-columns:1fr auto;
+  gap:4px 16px;align-items:center}
+.phrase-native{font-size:1.18rem;font-weight:bold;color:#00695C}
+.phrase-pron{font-size:.82rem;color:#888;font-style:italic;grid-column:1}
+.phrase-eng{color:#5a4030;font-size:.93rem;grid-row:1/3;align-self:center;text-align:right}
+.phrase-tts-btn{
+  background:#00695C;color:white;border:none;border-radius:20px;
+  padding:5px 14px;cursor:pointer;font-size:.82rem;font-weight:bold;
+  grid-row:1/3;align-self:center;white-space:nowrap;
+}
+.phrase-tts-btn:hover{opacity:.85}
+.phrase-dict-link{
+  display:inline-block;margin-top:4px;font-size:.78rem;color:#2a6aaa;
+  text-decoration:none;grid-column:1;
+}
+.phrase-dict-link:hover{text-decoration:underline}
+.back-link{display:inline-block;margin:10px 0 24px;color:#00695C;font-size:.9rem;
+  text-decoration:none;border:1px solid #00695C;border-radius:20px;padding:6px 18px}
+.back-link:hover{background:#00695C;color:white}
+.cta-box{background:#00695C;color:white;border-radius:10px;padding:22px 26px;margin:32px 0 8px}
+.cta-box h3{font-size:1.1rem;margin-bottom:10px}
+.cta-box ul{margin-left:18px;line-height:2}
+.cta-box li{font-size:.94rem}
+.audio-note{font-size:.78rem;background:#fff8e1;border:1px solid #ffe082;border-radius:6px;
+  padding:8px 12px;margin:12px 0;color:#5a4010}
+@media(max-width:600px){
+  .gn-header h1{font-size:1.35rem}
+  .phrase-card{grid-template-columns:1fr;}
+  .phrase-eng{text-align:left;grid-row:auto}
+  .phrase-tts-btn{grid-row:auto;justify-self:start;margin-top:6px}
+}
+</style>
+</head>
+<body>
+<div class="gn-header">
+  <div class="meta">Ojibwemowin · Chapter 6</div>
+  <h1>Ziigwan, niibino, dagwaagin, biboon</h1>
+  <div class="subtitle">The Seasons and Moons</div>
+</div>
+<div class="container">
+  <a class="back-link" href="../../chapters/06-giizis/">← Back to Chapter 6</a>
+  <div class="audio-note">🔊 Click any <strong>bold native word</strong> to see its meaning. The <em>"Hear it"</em> button uses your browser's speech synthesis (synthesized, not a native speaker). For recordings by fluent speakers, click "Dictionary" to open the Ojibwe People's Dictionary. <strong>The Ojibwe in this story is an AI-assisted draft and has not yet been reviewed by Ojibwe speakers.</strong></div>
+  <div class="opening">
+    <div class="label">Setting the Scene</div>
+    <p>A family follows the year through the work and food of each season.</p>
+  </div>
+<div class="panel"><svg viewBox="0 0 780 439" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;display:block" role="img" aria-label="Spring"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f5"/><stop offset="1" stop-color="#eaf6fb"/></linearGradient></defs><rect width="780" height="439" fill="url(#sk)"/><rect y="300" width="780" height="139" fill="#7aa874"/><rect x="144" y="230" width="12" height="80" fill="#5a3b22"/><circle cx="150" cy="215" r="44" fill="#4f8a4a"/><rect x="614" y="230" width="12" height="80" fill="#5a3b22"/><circle cx="620" cy="215" r="44" fill="#4f8a4a"/><g transform="translate(390,300) scale(1.0)"><circle cx="0" cy="-92" r="16" fill="#8a5a3c"/><rect x="-18" y="-76" width="36" height="62" rx="10" fill="#c9744a"/><rect x="-14" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/><rect x="3" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/></g></svg><div class="panel-caption"><div class="panel-top"><span class="panel-num">1</span><span class="panel-top-title">Spring</span></div><p class="panel-text"><span class="nw">Ziigwan<span class="pron-popup"><div class="pw">Ziigwan</div><div class="pg">spring</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('Ziigwan')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="Ziigwan" href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span> is the time of sugaring and fishing. The sap runs, and the birds return.</p></div></div>
+<div class="panel"><svg viewBox="0 0 780 439" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;display:block" role="img" aria-label="Summer"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f5"/><stop offset="1" stop-color="#eaf6fb"/></linearGradient></defs><rect width="780" height="439" fill="url(#sk)"/><rect y="300" width="780" height="139" fill="#7aa874"/><rect y="270" width="780" height="60" fill="#5fa8c9"/><path d="M0 285 Q60 275 120 285 T240 285 T360 285 T480 285 T600 285 T720 285 T840 285" stroke="#e8f6fb" stroke-width="3" fill="none" opacity=".7"/><circle cx="620" cy="90" r="36" fill="#f6c744"/><path d="M220,300 Q300,336 380,300 Q300,312 220,300 Z" fill="#b5834f"/><path d="M220,300 Q300,336 380,300" stroke="#7a5430" stroke-width="3" fill="none"/><g transform="translate(600,300) scale(1.0)"><circle cx="0" cy="-92" r="16" fill="#8a5a3c"/><rect x="-18" y="-76" width="36" height="62" rx="10" fill="#c9744a"/><rect x="-14" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/><rect x="3" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/></g></svg><div class="panel-caption"><div class="panel-top"><span class="panel-num">2</span><span class="panel-top-title">Summer</span></div><p class="panel-text"><span class="nw">Niibino<span class="pron-popup"><div class="pw">Niibino</div><div class="pg">summer</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('Niibino')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="Niibino" href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span> is the time of gardens, gathering and ceremony. The family picks berries by the lake.</p></div></div>
+<div class="panel"><svg viewBox="0 0 780 439" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;display:block" role="img" aria-label="Fall"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e59a7a"/><stop offset="1" stop-color="#f6d6b8"/></linearGradient></defs><rect width="780" height="439" fill="url(#sk)"/><rect y="300" width="780" height="139" fill="#7aa874"/><rect y="270" width="780" height="60" fill="#5fa8c9"/><path d="M0 285 Q60 275 120 285 T240 285 T360 285 T480 285 T600 285 T720 285 T840 285" stroke="#e8f6fb" stroke-width="3" fill="none" opacity=".7"/><path d="M320,300 Q400,336 480,300 Q400,312 320,300 Z" fill="#b5834f"/><path d="M320,300 Q400,336 480,300" stroke="#7a5430" stroke-width="3" fill="none"/><g transform="translate(660,300) scale(1.0)"><circle cx="0" cy="-92" r="16" fill="#8a5a3c"/><rect x="-18" y="-76" width="36" height="62" rx="10" fill="#c9744a"/><rect x="-14" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/><rect x="3" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/></g></svg><div class="panel-caption"><div class="panel-top"><span class="panel-num">3</span><span class="panel-top-title">Fall</span></div><p class="panel-text"><span class="nw">Dagwaagin<span class="pron-popup"><div class="pw">Dagwaagin</div><div class="pg">fall</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('Dagwaagin')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="Dagwaagin" href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span> is the time of ricing and hunting. During <span class="nw">Manoominike-giizis<span class="pron-popup"><div class="pw">Manoominike-giizis</div><div class="pg">the wild rice moon</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('Manoominike-giizis')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="Manoominike-giizis" href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span>, families go to the rice beds.</p></div></div>
+<div class="panel"><svg viewBox="0 0 780 439" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;display:block" role="img" aria-label="Winter"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9f0"/><stop offset="1" stop-color="#f5f8fa"/></linearGradient></defs><rect width="780" height="439" fill="url(#sk)"/><rect y="300" width="780" height="139" fill="#f1f6f8"/><polygon points="60,300 26,300 60,210" fill="#2f6b4a"/><polygon points="60,300 94,300 60,210" fill="#2f6b4a"/><polygon points="34,250 86,250 60,185" fill="#3a8057"/><rect x="56" y="300" width="8" height="18" fill="#5a3b22"/><polygon points="150,300 116,300 150,210" fill="#2f6b4a"/><polygon points="150,300 184,300 150,210" fill="#2f6b4a"/><polygon points="124,250 176,250 150,185" fill="#3a8057"/><rect x="146" y="300" width="8" height="18" fill="#5a3b22"/><polygon points="700,300 666,300 700,210" fill="#2f6b4a"/><polygon points="700,300 734,300 700,210" fill="#2f6b4a"/><polygon points="674,250 726,250 700,185" fill="#3a8057"/><rect x="696" y="300" width="8" height="18" fill="#5a3b22"/><path d="M490,320 Q560,170 630,320 Z" fill="#c9a36a"/><path d="M546,320 Q560,260 574,320 Z" fill="#4a3320"/><polygon points="284,322 316,322 300,282" fill="#e8742a"/><polygon points="291,322 309,322 300,296" fill="#f6c744"/><rect x="276" y="322" width="48" height="6" fill="#4a3320"/></svg><div class="panel-caption"><div class="panel-top"><span class="panel-num">4</span><span class="panel-top-title">Winter</span></div><p class="panel-text"><span class="nw">Biboon<span class="pron-popup"><div class="pw">Biboon</div><div class="pg">winter</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('Biboon')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="Biboon" href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span> is the time of trapping, storytelling and rest. A child looks out and says <span class="nw">Zoogipon noongom.<span class="pron-popup"><div class="pw">Zoogipon noongom.</div><div class="pg">It is snowing today.</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('Zoogipon noongom.')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="Zoogipon noongom." href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span></p></div></div>
+<div class="panel"><svg viewBox="0 0 780 439" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;display:block" role="img" aria-label="The Year Turns"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c59f"/><stop offset="1" stop-color="#fde9d0"/></linearGradient></defs><rect width="780" height="439" fill="url(#sk)"/><rect y="300" width="780" height="139" fill="#7aa874"/><rect x="144" y="230" width="12" height="80" fill="#5a3b22"/><circle cx="150" cy="215" r="44" fill="#4f8a4a"/><g transform="translate(390,300) scale(1.0)"><circle cx="0" cy="-92" r="16" fill="#8a5a3c"/><rect x="-18" y="-76" width="36" height="62" rx="10" fill="#c9744a"/><rect x="-14" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/><rect x="3" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/></g></svg><div class="panel-caption"><div class="panel-top"><span class="panel-num">5</span><span class="panel-top-title">The Year Turns</span></div><p class="panel-text">The moons keep the year. The family says the names together and looks forward to spring.</p></div></div>
+
+  <div class="section-head">Key Phrases — Click to Hear</div>
+  <div class="phrase-card"><div class="phrase-native">ziigwan</div><div class="phrase-eng">spring</div><div><button class="phrase-tts-btn" data-word="ziigwan">🔊 Hear it</button></div><a class="phrase-dict-link" data-word="ziigwan" href="#" target="_blank" rel="noopener">📖</a></div><div class="phrase-card"><div class="phrase-native">niibino</div><div class="phrase-eng">summer</div><div><button class="phrase-tts-btn" data-word="niibino">🔊 Hear it</button></div><a class="phrase-dict-link" data-word="niibino" href="#" target="_blank" rel="noopener">📖</a></div><div class="phrase-card"><div class="phrase-native">dagwaagin</div><div class="phrase-eng">fall</div><div><button class="phrase-tts-btn" data-word="dagwaagin">🔊 Hear it</button></div><a class="phrase-dict-link" data-word="dagwaagin" href="#" target="_blank" rel="noopener">📖</a></div><div class="phrase-card"><div class="phrase-native">biboon</div><div class="phrase-eng">winter</div><div><button class="phrase-tts-btn" data-word="biboon">🔊 Hear it</button></div><a class="phrase-dict-link" data-word="biboon" href="#" target="_blank" rel="noopener">📖</a></div><div class="phrase-card"><div class="phrase-native">Manoominike-giizis</div><div class="phrase-eng">wild rice moon</div><div><button class="phrase-tts-btn" data-word="Manoominike-giizis">🔊 Hear it</button></div><a class="phrase-dict-link" data-word="Manoominike-giizis" href="#" target="_blank" rel="noopener">📖</a></div><div class="phrase-card"><div class="phrase-native">Zoogipon noongom.</div><div class="phrase-eng">It is snowing today.</div><div><button class="phrase-tts-btn" data-word="Zoogipon noongom.">🔊 Hear it</button></div><a class="phrase-dict-link" data-word="Zoogipon noongom." href="#" target="_blank" rel="noopener">📖</a></div>
+</div>
+<script>
+// ── Pronunciation popup ──────────────────────────────────────────────────────
+let _activePopup = null;
+
+function closeAll() {
+  if (_activePopup) { _activePopup.classList.remove('open'); _activePopup = null; }
+}
+
+document.addEventListener('click', function(e) {
+  if (!e.target.closest('.nw')) closeAll();
+});
+
+document.querySelectorAll('.nw').forEach(function(el) {
+  el.addEventListener('click', function(e) {
+    e.stopPropagation();
+    const popup = el.querySelector('.pron-popup');
+    if (!popup) return;
+    if (popup.classList.contains('open')) { closeAll(); return; }
+    closeAll();
+    popup.classList.add('open');
+    _activePopup = popup;
+    // Ensure popup stays in viewport
+    const rect = popup.getBoundingClientRect();
+    if (rect.left < 8) popup.style.left = '0'; popup.style.transform = 'none';
+    if (rect.right > window.innerWidth - 8) {
+      popup.style.left = 'auto'; popup.style.right = '0'; popup.style.transform = 'none';
+    }
+  });
+});
+
+// ── Text-to-Speech ───────────────────────────────────────────────────────────
+function speakWord(word) {
+  if (!window.speechSynthesis) { alert('Speech not supported in this browser.'); return; }
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(word);
+  u.lang = 'en-US';
+  u.rate = 0.75;
+  u.pitch = 1.0;
+  // Try to find a voice; fallback to default
+  const voices = speechSynthesis.getVoices();
+  const v = voices.find(v => v.lang.startsWith('en-US')) || voices[0];
+  if (v) u.voice = v;
+  speechSynthesis.speak(u);
+}
+
+// Ensure voices are loaded
+if (speechSynthesis.onvoiceschanged !== undefined) {
+  speechSynthesis.onvoiceschanged = function() {};
+}
+
+// ── Dictionary links ─────────────────────────────────────────────────────────
+const DICT_BASE = "https://ojibwe.lib.umn.edu/search?q=";
+const DICT_LABEL = "Ojibwe People's Dictionary ↗";
+
+document.querySelectorAll('.pron-popup .pbtn-dict').forEach(function(a) {
+  const word = a.dataset.word;
+  a.href = DICT_BASE + encodeURIComponent(word);
+  a.textContent = DICT_LABEL;
+});
+
+// Phrase TTS buttons
+document.querySelectorAll('.phrase-tts-btn').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    speakWord(btn.dataset.word);
+  });
+});
+// Phrase dict links
+document.querySelectorAll('.phrase-dict-link').forEach(function(a) {
+  a.href = DICT_BASE + encodeURIComponent(a.dataset.word);
+  a.textContent = '📖 ' + DICT_LABEL;
+});
+</script>
+</body>
+</html>
