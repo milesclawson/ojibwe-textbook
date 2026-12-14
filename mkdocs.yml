@@ -59,8 +59,10 @@ plugins:
 
 nav:
   - Home: index.md
+  - Start Here: start-here.md
   - Course Description: course-description.md
   - Pronunciation Guide: pronunciation.md
+  - Pacing Guide: pacing-guide.md
   - Chapters:
     - Overview: chapters/index.md
     - "Chapter 1 — Aaniin (Greetings & Identity)":
@@ -93,6 +95,47 @@ nav:
     - End-of-Year Exam (Chs 5–8): exams/endofyear.md
     - ACTFL Proficiency Scale: exams/actfl.md
     - Self-Assessment Tool: exams/self-assessment.md
+  - Indigenous Cuisine:
+    - Overview: cuisine/index.md
+    - Teacher Guide: cuisine/teacher-guide.md
+    - Exit Ticket Objectives: cuisine/exit-tickets.md
+    - Cuisine Vocabulary: cuisine/vocabulary.md
+    - "Unit 1 — Food, Land and Language":
+      - "1. Naming Our Foods": cuisine/lessons/01-naming-our-foods.md
+      - "2. Eating and Not Eating": cuisine/lessons/02-eating-and-not-eating.md
+      - "3. Where Our Food Comes From": cuisine/lessons/03-where-our-food-comes-from.md
+    - "Unit 2 — Gathering: Berries, Plants and Medicine":
+      - "4. Berries and Fruit": cuisine/lessons/04-berries-and-fruit.md
+      - "5. Plants, Medicine and Offerings": cuisine/lessons/05-plants-medicine-and-offerings.md
+      - "6. Taking Only What We Need": cuisine/lessons/06-taking-only-what-we-need.md
+    - "Unit 3 — Manoomin and the Three Sisters":
+      - "7. Manoomin: Wild Rice": cuisine/lessons/07-manoomin-wild-rice.md
+      - "8. Mandaamin and the Three Sisters": cuisine/lessons/08-mandaamin-and-the-three-sisters.md
+      - "9. Planting and Tending": cuisine/lessons/09-planting-and-tending.md
+    - "Unit 4 — Hunting and Fishing":
+      - "10. Deer, Moose and Meat": cuisine/lessons/10-deer-moose-and-meat.md
+      - "11. Fish and Fishing": cuisine/lessons/11-fish-and-fishing.md
+      - "12. Using the Whole Animal": cuisine/lessons/12-using-the-whole-animal.md
+    - "Unit 5 — The Seasonal Round and Preserving Food":
+      - "13. Moons and Seasons of Food": cuisine/lessons/13-moons-and-seasons-of-food.md
+      - "14. Maple Sugar": cuisine/lessons/14-maple-sugar.md
+      - "15. Preserving and Storing Food": cuisine/lessons/15-preserving-and-storing-food.md
+    - "Unit 6 — The Kitchen: Preparing and Sharing Food":
+      - "16. In the Kitchen": cuisine/lessons/16-in-the-kitchen.md
+      - "17. Following a Recipe": cuisine/lessons/17-following-a-recipe.md
+      - "18. Cooking Day": cuisine/lessons/18-cooking-day.md
+    - "Unit 7 — Food, Ceremony and Story":
+      - "19. Feasting and Hospitality": cuisine/lessons/19-feasting-and-hospitality.md
+      - "20. Food and Ceremony": cuisine/lessons/20-food-and-ceremony.md
+      - "21. Food Stories": cuisine/lessons/21-food-stories.md
+    - "Unit 8 — Removal, Rations and Boarding Schools":
+      - "22. Treaties and Food Rights": cuisine/lessons/22-treaties-and-food-rights.md
+      - "23. Rations and Removal": cuisine/lessons/23-rations-and-removal.md
+      - "24. Food at Boarding Schools": cuisine/lessons/24-food-at-boarding-schools.md
+    - "Unit 9 — Food Sovereignty and Presenting Our Work":
+      - "25. Food Sovereignty": cuisine/lessons/25-food-sovereignty.md
+      - "26. Seeds and Seed Keepers": cuisine/lessons/26-seeds-and-seed-keepers.md
+      - "27. Our Food Story: Presenting": cuisine/lessons/27-our-food-story-presenting.md
   - Games:
     - Hub: games/index.md
     - Word Match: games/word-match.md
@@ -101,6 +144,30 @@ nav:
     - Sentence Scramble: games/sentence-scramble.md
     - Dodem Defense: games/dodem-defense.md
     - Verb Builder: games/verb-builder.md
+  - MicroSims:
+    - Exit Ticket: sims/exit-ticket/index.md
+    - Greeting Selector: sims/greeting-selector/index.md
+    - Dodem Network: sims/dodem-network/index.md
+    - Name Builder: sims/name-builder/index.md
+    - Number Trainer: sims/number-trainer/index.md
+    - Color Verbs: sims/color-verbs/index.md
+    - Number Builder: sims/number-builder/index.md
+  - Learning Graph:
+    - Introduction: learning-graph/index.md
+    - Concept List: learning-graph/concept-list.md
+    - Graph Quality Analysis: learning-graph/quality-metrics.md
+    - Concept Taxonomy: learning-graph/concept-taxonomy.md
+    - Taxonomy Distribution Report: learning-graph/taxonomy-distribution.md
+  - Novellas:
+    - "Chapter 1 — Aaniin! Aaniin ezhinikaazoyan?": novellas/ch01-aaniin/index.html
+    - "Chapter 2 — Niswi ode'iminag": novellas/ch02-akiing/index.html
+    - "Chapter 3 — Nimaajiaa gikino'amaadiiwigamigong": novellas/ch03-bimaadizi/index.html
+    - "Chapter 4 — Nimino-ayaa": novellas/ch04-indoodemen/index.html
+    - "Chapter 5 — The Seven Teachings": novellas/ch05-anishinaabe-bimaadiziwin/index.html
+    - "Chapter 6 — Ziigwan, niibino, dagwaagin, biboon": novellas/ch06-giizis/index.html
+    - "Chapter 7 — Aabiding": novellas/ch07-mino-bimaatisiiwin/index.html
+    - "Chapter 8 — Aki": novellas/ch08-aki/index.html
+  - FAQ: faq.md
   - Glossary: glossary.md
   - Vocabulary Domains (Supplementary): vocabulary-domains.md
   - For Teachers: for-teachers.md

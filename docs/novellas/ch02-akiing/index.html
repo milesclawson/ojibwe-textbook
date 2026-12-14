@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Niswi ode&#x27;iminag — Ojibwemowin</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Georgia',serif;background:#f4faf8;color:#1a1008;line-height:1.65}
+.gn-header{background:#00695C;color:#fff;padding:28px 20px 22px;text-align:center}
+.gn-header .subtitle{font-size:.95rem;opacity:.85;margin-top:6px;font-style:italic}
+.gn-header h1{font-size:1.7rem;font-weight:bold;letter-spacing:.5px}
+.gn-header .meta{font-size:.82rem;opacity:.7;margin-top:4px}
+.container{max-width:860px;margin:0 auto;padding:0 16px 60px}
+.opening{background:white;border-left:5px solid #00695C;border-radius:0 8px 8px 0;
+  padding:22px 24px;margin:32px 0 24px;font-size:1.05rem;color:#2d1800;
+  box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.opening .label{font-size:.78rem;text-transform:uppercase;letter-spacing:1.5px;
+  color:#00695C;font-weight:bold;margin-bottom:8px}
+.panel{background:white;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.08);
+  margin:22px 0;overflow:hidden}
+.panel-img{width:100%;display:block;background:#e8d0b0}
+.panel-caption{padding:18px 22px 20px}
+.panel-num{display:inline-block;background:#00695C;color:white;width:28px;height:28px;
+  border-radius:50%;text-align:center;line-height:28px;font-size:.8rem;font-weight:bold;
+  margin-right:10px;flex-shrink:0}
+.panel-top{display:flex;align-items:center;margin-bottom:10px}
+.panel-top-title{font-weight:bold;font-size:1rem;color:#00695C}
+.panel-text{font-size:.97rem;color:#2d1800;line-height:1.7}
+/* ── Native word chip ── */
+.nw{
+  font-weight:bold;color:#00695C;font-size:1.05em;
+  cursor:pointer;border-bottom:2px dotted #00695C;
+  position:relative;white-space:nowrap;display:inline-block;
+}
+.nw::after{content:"🔊";font-size:.7em;margin-left:3px;opacity:.6;vertical-align:super}
+/* ── Pronunciation popup ── */
+.pron-popup{
+  display:none;position:absolute;bottom:calc(100% + 8px);left:50%;
+  transform:translateX(-50%);z-index:999;
+  background:#1a1008;color:#fff;border-radius:10px;
+  padding:12px 14px;min-width:220px;max-width:320px;
+  box-shadow:0 4px 20px rgba(0,0,0,.45);
+  font-family:Georgia,serif;
+}
+.pron-popup.open{display:block}
+.pron-popup .pw{font-size:1.15rem;font-weight:bold;color:#FFD580;margin-bottom:4px}
+.pron-popup .pp{font-size:.85rem;color:#d0c090;font-style:italic;margin-bottom:2px}
+.pron-popup .pp::before{content:"/ ";opacity:.6}
+.pron-popup .pp::after{content:" /";opacity:.6}
+.pron-popup .pg{font-size:.82rem;color:#b0a090;margin-bottom:10px}
+.pron-popup .pbtns{display:flex;gap:7px;flex-wrap:wrap}
+.pron-popup .pbtn{
+  border:none;border-radius:6px;padding:5px 10px;cursor:pointer;
+  font-size:.78rem;font-weight:bold;display:flex;align-items:center;gap:4px;
+}
+.pron-popup .pbtn-tts{background:#FF8C00;color:#fff}
+.pron-popup .pbtn-tts:hover{background:#e07800}
+.pron-popup .pbtn-dict{background:#2a6aaa;color:#fff;text-decoration:none}
+.pron-popup .pbtn-dict:hover{background:#1a5080}
+.pron-popup .pnote{font-size:.72rem;color:#908070;margin-top:8px}
+/* caret */
+.pron-popup::after{
+  content:"";position:absolute;top:100%;left:50%;transform:translateX(-50%);
+  border:8px solid transparent;border-top-color:#1a1008;
+}
+.section-head{margin:36px 0 12px;padding-bottom:6px;border-bottom:2px solid #00695C;
+  font-size:1.15rem;font-weight:bold;color:#00695C;text-transform:uppercase;letter-spacing:.5px}
+.teaching-table{width:100%;border-collapse:collapse;margin-bottom:16px;background:white;
+  border-radius:8px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.07)}
+.teaching-table th{background:#00695C;color:white;padding:10px 14px;text-align:left;font-size:.88rem}
+.teaching-table td{padding:10px 14px;border-bottom:1px solid #ede6d6;font-size:.93rem;vertical-align:top}
+.teaching-table tr:last-child td{border-bottom:none}
+.teaching-table tr:nth-child(even) td{background:#faf7f1}
+.phrase-card{background:white;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,.07);
+  margin:10px 0;padding:14px 18px;display:grid;grid-template-columns:1fr auto;
+  gap:4px 16px;align-items:center}
+.phrase-native{font-size:1.18rem;font-weight:bold;color:#00695C}
+.phrase-pron{font-size:.82rem;color:#888;font-style:italic;grid-column:1}
+.phrase-eng{color:#5a4030;font-size:.93rem;grid-row:1/3;align-self:center;text-align:right}
+.phrase-tts-btn{
+  background:#00695C;color:white;border:none;border-radius:20px;
+  padding:5px 14px;cursor:pointer;font-size:.82rem;font-weight:bold;
+  grid-row:1/3;align-self:center;white-space:nowrap;
+}
+.phrase-tts-btn:hover{opacity:.85}
+.phrase-dict-link{
+  display:inline-block;margin-top:4px;font-size:.78rem;color:#2a6aaa;
+  text-decoration:none;grid-column:1;
+}
+.phrase-dict-link:hover{text-decoration:underline}
+.back-link{display:inline-block;margin:10px 0 24px;color:#00695C;font-size:.9rem;
+  text-decoration:none;border:1px solid #00695C;border-radius:20px;padding:6px 18px}
+.back-link:hover{background:#00695C;color:white}
+.cta-box{background:#00695C;color:white;border-radius:10px;padding:22px 26px;margin:32px 0 8px}
+.cta-box h3{font-size:1.1rem;margin-bottom:10px}
+.cta-box ul{margin-left:18px;line-height:2}
+.cta-box li{font-size:.94rem}
+.audio-note{font-size:.78rem;background:#fff8e1;border:1px solid #ffe082;border-radius:6px;
+  padding:8px 12px;margin:12px 0;color:#5a4010}
+@media(max-width:600px){
+  .gn-header h1{font-size:1.35rem}
+  .phrase-card{grid-template-columns:1fr;}
+  .phrase-eng{text-align:left;grid-row:auto}
+  .phrase-tts-btn{grid-row:auto;justify-self:start;margin-top:6px}
+}
+</style>
+</head>
+<body>
+<div class="gn-header">
+  <div class="meta">Ojibwemowin · Chapter 2</div>
+  <h1>Niswi ode&#x27;iminag</h1>
+  <div class="subtitle">Three strawberries — Numbers, Colors and Animacy</div>
+</div>
+<div class="container">
+  <a class="back-link" href="../../chapters/02-akiing/">← Back to Chapter 2</a>
+  <div class="audio-note">🔊 Click any <strong>bold native word</strong> to see its meaning. The <em>"Hear it"</em> button uses your browser's speech synthesis (synthesized, not a native speaker). For recordings by fluent speakers, click "Dictionary" to open the Ojibwe People's Dictionary. <strong>The Ojibwe in this story is an AI-assisted draft and has not yet been reviewed by Ojibwe speakers.</strong></div>
+  <div class="opening">
+    <div class="label">Setting the Scene</div>
+    <p>At a farmers&#x27; market table, Jo counts and describes the foods, and notices that some words behave differently.</p>
+  </div>
+<div class="panel"><svg viewBox="0 0 780 439" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;display:block" role="img" aria-label="The Market Table"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f5"/><stop offset="1" stop-color="#eaf6fb"/></linearGradient></defs><rect width="780" height="439" fill="url(#sk)"/><rect y="300" width="780" height="139" fill="#7aa874"/><rect x="280" y="262" width="220" height="14" rx="4" fill="#8a5a3c"/><rect x="294" y="276" width="10" height="46" fill="#6b4529"/><rect x="476" y="276" width="10" height="46" fill="#6b4529"/><circle cx="310" cy="250" r="14" fill="#c8334a" stroke="#4a3320" stroke-width="2"/><circle cx="354" cy="250" r="14" fill="#f0c43a" stroke="#4a3320" stroke-width="2"/><circle cx="398" cy="250" r="14" fill="#d9a35c" stroke="#4a3320" stroke-width="2"/><circle cx="442" cy="250" r="14" fill="#8b6b3a" stroke="#4a3320" stroke-width="2"/><g transform="translate(150,300) scale(1.0)"><circle cx="0" cy="-92" r="16" fill="#8a5a3c"/><rect x="-18" y="-76" width="36" height="62" rx="10" fill="#c9744a"/><rect x="-14" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/><rect x="3" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/></g><g transform="translate(640,300) scale(1.0)"><circle cx="0" cy="-92" r="16" fill="#8a5a3c"/><rect x="-18" y="-76" width="36" height="62" rx="10" fill="#2f7f8f"/><rect x="-14" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/><rect x="3" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/></g></svg><div class="panel-caption"><div class="panel-top"><span class="panel-num">1</span><span class="panel-top-title">The Market Table</span></div><p class="panel-text">Jo sets out foods on the table: berries, corn, bread and wild rice. The words for these foods are not all the same kind. Some are animate and some are inanimate.</p></div></div>
+<div class="panel"><svg viewBox="0 0 780 439" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;display:block" role="img" aria-label="Counting"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f5"/><stop offset="1" stop-color="#eaf6fb"/></linearGradient></defs><rect width="780" height="439" fill="url(#sk)"/><rect y="300" width="780" height="139" fill="#7aa874"/><rect x="280" y="262" width="220" height="14" rx="4" fill="#8a5a3c"/><rect x="294" y="276" width="10" height="46" fill="#6b4529"/><rect x="476" y="276" width="10" height="46" fill="#6b4529"/><circle cx="310" cy="250" r="14" fill="#c8334a" stroke="#4a3320" stroke-width="2"/><circle cx="354" cy="250" r="14" fill="#c8334a" stroke="#4a3320" stroke-width="2"/><circle cx="398" cy="250" r="14" fill="#c8334a" stroke="#4a3320" stroke-width="2"/><g transform="translate(150,300) scale(1.0)"><circle cx="0" cy="-92" r="16" fill="#8a5a3c"/><rect x="-18" y="-76" width="36" height="62" rx="10" fill="#c9744a"/><rect x="-14" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/><rect x="3" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/></g></svg><div class="panel-caption"><div class="panel-top"><span class="panel-num">2</span><span class="panel-top-title">Counting</span></div><p class="panel-text">Jo counts the strawberries: <span class="nw">bezhig<span class="pron-popup"><div class="pw">bezhig</div><div class="pg">one</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('bezhig')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="bezhig" href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span>, <span class="nw">niizh<span class="pron-popup"><div class="pw">niizh</div><div class="pg">two</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('niizh')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="niizh" href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span>, <span class="nw">niswi<span class="pron-popup"><div class="pw">niswi</div><div class="pg">three</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('niswi')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="niswi" href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span>. <span class="nw">Niswi ode&#x27;iminag.<span class="pron-popup"><div class="pw">Niswi ode&#x27;iminag.</div><div class="pg">Three strawberries.</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('Niswi ode'iminag.')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="Niswi ode&#x27;iminag." href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span> The ending -ag shows more than one animate thing.</p></div></div>
+<div class="panel"><svg viewBox="0 0 780 439" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;display:block" role="img" aria-label="This One and That One"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f5"/><stop offset="1" stop-color="#eaf6fb"/></linearGradient></defs><rect width="780" height="439" fill="url(#sk)"/><rect y="300" width="780" height="139" fill="#7aa874"/><rect x="280" y="262" width="220" height="14" rx="4" fill="#8a5a3c"/><rect x="294" y="276" width="10" height="46" fill="#6b4529"/><rect x="476" y="276" width="10" height="46" fill="#6b4529"/><circle cx="310" cy="250" r="14" fill="#d9a35c" stroke="#4a3320" stroke-width="2"/><circle cx="354" cy="250" r="14" fill="#f0c43a" stroke="#4a3320" stroke-width="2"/><g transform="translate(150,300) scale(1.0)"><circle cx="0" cy="-92" r="16" fill="#8a5a3c"/><rect x="-18" y="-76" width="36" height="62" rx="10" fill="#c9744a"/><rect x="-14" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/><rect x="3" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/></g><g transform="translate(640,300) scale(1.0)"><circle cx="0" cy="-92" r="16" fill="#8a5a3c"/><rect x="-18" y="-76" width="36" height="62" rx="10" fill="#2f7f8f"/><rect x="-14" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/><rect x="3" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/></g></svg><div class="panel-caption"><div class="panel-top"><span class="panel-num">3</span><span class="panel-top-title">This One and That One</span></div><p class="panel-text">Jo points to the bread. <span class="nw">O&#x27;ow bakwezhigan.<span class="pron-popup"><div class="pw">O&#x27;ow bakwezhigan.</div><div class="pg">This (inanimate) bread.</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('O'ow bakwezhigan.')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="O&#x27;ow bakwezhigan." href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span> Then Jo points to the wild rice. Wild rice is animate, so the word changes: <span class="nw">wa&#x27;aw manoomin<span class="pron-popup"><div class="pw">wa&#x27;aw manoomin</div><div class="pg">this (animate) wild rice</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('wa'aw manoomin')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="wa&#x27;aw manoomin" href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span>.</p></div></div>
+<div class="panel"><svg viewBox="0 0 780 439" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;display:block" role="img" aria-label="Colors Are Verbs"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f5"/><stop offset="1" stop-color="#eaf6fb"/></linearGradient></defs><rect width="780" height="439" fill="url(#sk)"/><rect y="300" width="780" height="139" fill="#7aa874"/><rect x="280" y="262" width="220" height="14" rx="4" fill="#8a5a3c"/><rect x="294" y="276" width="10" height="46" fill="#6b4529"/><rect x="476" y="276" width="10" height="46" fill="#6b4529"/><circle cx="310" cy="250" r="14" fill="#c8334a" stroke="#4a3320" stroke-width="2"/><circle cx="354" cy="250" r="14" fill="#f0c43a" stroke="#4a3320" stroke-width="2"/><g transform="translate(150,300) scale(1.0)"><circle cx="0" cy="-92" r="16" fill="#8a5a3c"/><rect x="-18" y="-76" width="36" height="62" rx="10" fill="#c9744a"/><rect x="-14" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/><rect x="3" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/></g></svg><div class="panel-caption"><div class="panel-top"><span class="panel-num">4</span><span class="panel-top-title">Colors Are Verbs</span></div><p class="panel-text">Jo describes the colors. <span class="nw">Ode&#x27;imin miskozii.<span class="pron-popup"><div class="pw">Ode&#x27;imin miskozii.</div><div class="pg">The strawberry is red.</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('Ode'imin miskozii.')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="Ode&#x27;imin miskozii." href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span> <span class="nw">Mandaamin ozaawaa.<span class="pron-popup"><div class="pw">Mandaamin ozaawaa.</div><div class="pg">The corn is yellow.</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('Mandaamin ozaawaa.')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="Mandaamin ozaawaa." href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span> Colors are verbs, so they change with animacy.</p></div></div>
+<div class="panel"><svg viewBox="0 0 780 439" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;display:block" role="img" aria-label="Thank You"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e59a7a"/><stop offset="1" stop-color="#f6d6b8"/></linearGradient></defs><rect width="780" height="439" fill="url(#sk)"/><rect y="300" width="780" height="139" fill="#7aa874"/><rect x="280" y="262" width="220" height="14" rx="4" fill="#8a5a3c"/><rect x="294" y="276" width="10" height="46" fill="#6b4529"/><rect x="476" y="276" width="10" height="46" fill="#6b4529"/><g transform="translate(150,300) scale(1.0)"><circle cx="0" cy="-92" r="16" fill="#8a5a3c"/><rect x="-18" y="-76" width="36" height="62" rx="10" fill="#c9744a"/><rect x="-14" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/><rect x="3" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/></g><g transform="translate(640,300) scale(1.0)"><circle cx="0" cy="-92" r="16" fill="#8a5a3c"/><rect x="-18" y="-76" width="36" height="62" rx="10" fill="#2f7f8f"/><rect x="-14" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/><rect x="3" y="-16" width="11" height="34" rx="4" fill="#3b2a20"/></g></svg><div class="panel-caption"><div class="panel-top"><span class="panel-num">5</span><span class="panel-top-title">Thank You</span></div><p class="panel-text">At the end of the day, Jo thanks the customer. <span class="nw">Miigwech.<span class="pron-popup"><div class="pw">Miigwech.</div><div class="pg">Thank you.</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('Miigwech.')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="Miigwech." href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span> The customer says <span class="nw">Baanimaa.<span class="pron-popup"><div class="pw">Baanimaa.</div><div class="pg">See you later.</div><div class="pbtns"><button class="pbtn pbtn-tts" onclick="speakWord('Baanimaa.')">🔊 Hear it</button><a class="pbtn pbtn-dict" data-word="Baanimaa." href="#" target="_blank" rel="noopener">📖 Dictionary</a></div><div class="pnote">🔊 = synthesized speech (not a native speaker) · Dictionary = recorded native speakers</div></span></span></p></div></div>
+
+  <div class="section-head">Key Phrases — Click to Hear</div>
+  <div class="phrase-card"><div class="phrase-native">bezhig, niizh, niswi</div><div class="phrase-eng">one, two, three</div><div><button class="phrase-tts-btn" data-word="bezhig, niizh, niswi">🔊 Hear it</button></div><a class="phrase-dict-link" data-word="bezhig, niizh, niswi" href="#" target="_blank" rel="noopener">📖</a></div><div class="phrase-card"><div class="phrase-native">ode&#x27;imin</div><div class="phrase-eng">strawberry</div><div><button class="phrase-tts-btn" data-word="ode&#x27;imin">🔊 Hear it</button></div><a class="phrase-dict-link" data-word="ode&#x27;imin" href="#" target="_blank" rel="noopener">📖</a></div><div class="phrase-card"><div class="phrase-native">mandaamin</div><div class="phrase-eng">corn</div><div><button class="phrase-tts-btn" data-word="mandaamin">🔊 Hear it</button></div><a class="phrase-dict-link" data-word="mandaamin" href="#" target="_blank" rel="noopener">📖</a></div><div class="phrase-card"><div class="phrase-native">miskozii</div><div class="phrase-eng">it is red</div><div><button class="phrase-tts-btn" data-word="miskozii">🔊 Hear it</button></div><a class="phrase-dict-link" data-word="miskozii" href="#" target="_blank" rel="noopener">📖</a></div><div class="phrase-card"><div class="phrase-native">ozaawaa</div><div class="phrase-eng">it is yellow</div><div><button class="phrase-tts-btn" data-word="ozaawaa">🔊 Hear it</button></div><a class="phrase-dict-link" data-word="ozaawaa" href="#" target="_blank" rel="noopener">📖</a></div><div class="phrase-card"><div class="phrase-native">O&#x27;ow bakwezhigan.</div><div class="phrase-eng">This bread (inanimate).</div><div><button class="phrase-tts-btn" data-word="O&#x27;ow bakwezhigan.">🔊 Hear it</button></div><a class="phrase-dict-link" data-word="O&#x27;ow bakwezhigan." href="#" target="_blank" rel="noopener">📖</a></div>
+</div>
+<script>
+// ── Pronunciation popup ──────────────────────────────────────────────────────
+let _activePopup = null;
+
+function closeAll() {
+  if (_activePopup) { _activePopup.classList.remove('open'); _activePopup = null; }
+}
+
+document.addEventListener('click', function(e) {
+  if (!e.target.closest('.nw')) closeAll();
+});
+
+document.querySelectorAll('.nw').forEach(function(el) {
+  el.addEventListener('click', function(e) {
+    e.stopPropagation();
+    const popup = el.querySelector('.pron-popup');
+    if (!popup) return;
+    if (popup.classList.contains('open')) { closeAll(); return; }
+    closeAll();
+    popup.classList.add('open');
+    _activePopup = popup;
+    // Ensure popup stays in viewport
+    const rect = popup.getBoundingClientRect();
+    if (rect.left < 8) popup.style.left = '0'; popup.style.transform = 'none';
+    if (rect.right > window.innerWidth - 8) {
+      popup.style.left = 'auto'; popup.style.right = '0'; popup.style.transform = 'none';
+    }
+  });
+});
+
+// ── Text-to-Speech ───────────────────────────────────────────────────────────
+function speakWord(word) {
+  if (!window.speechSynthesis) { alert('Speech not supported in this browser.'); return; }
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(word);
+  u.lang = 'en-US';
+  u.rate = 0.75;
+  u.pitch = 1.0;
+  // Try to find a voice; fallback to default
+  const voices = speechSynthesis.getVoices();
+  const v = voices.find(v => v.lang.startsWith('en-US')) || voices[0];
+  if (v) u.voice = v;
+  speechSynthesis.speak(u);
+}
+
+// Ensure voices are loaded
+if (speechSynthesis.onvoiceschanged !== undefined) {
+  speechSynthesis.onvoiceschanged = function() {};
+}
+
+// ── Dictionary links ─────────────────────────────────────────────────────────
+const DICT_BASE = "https://ojibwe.lib.umn.edu/search?q=";
+const DICT_LABEL = "Ojibwe People's Dictionary ↗";
+
+document.querySelectorAll('.pron-popup .pbtn-dict').forEach(function(a) {
+  const word = a.dataset.word;
+  a.href = DICT_BASE + encodeURIComponent(word);
+  a.textContent = DICT_LABEL;
+});
+
+// Phrase TTS buttons
+document.querySelectorAll('.phrase-tts-btn').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    speakWord(btn.dataset.word);
+  });
+});
+// Phrase dict links
+document.querySelectorAll('.phrase-dict-link').forEach(function(a) {
+  a.href = DICT_BASE + encodeURIComponent(a.dataset.word);
+  a.textContent = '📖 ' + DICT_LABEL;
+});
+</script>
+</body>
+</html>

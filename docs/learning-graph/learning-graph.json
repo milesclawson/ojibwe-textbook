@@ -1,0 +1,1736 @@
+{
+ "metadata": {
+  "title": "Ojibwemowin — Beginning Ojibwe Language",
+  "description": "A high school introductory course pairing Ojibwe language acquisition with AIS 112 and AIS 130 content across 8 chapters and a 27-lesson Indigenous Cuisine strand.",
+  "creator": "Miles Lawson / ISD 197",
+  "date": "2026-12-14",
+  "version": "1.0",
+  "format": "Learning Graph JSON v1.0",
+  "schema": "https://raw.githubusercontent.com/dmccreary/learning-graphs/refs/heads/main/src/schema/learning-graph-schema.json",
+  "license": "CC BY-NC-SA 4.0 DEED"
+ },
+ "groups": {
+  "FOUND": {
+   "classifierName": "Foundation Concepts",
+   "color": "SteelBlue",
+   "font": {
+    "color": "white"
+   }
+  },
+  "GREET": {
+   "classifierName": "Greetings and Identity",
+   "color": "LimeGreen",
+   "font": {
+    "color": "black"
+   }
+  },
+  "GRAM": {
+   "classifierName": "Grammar and Structure",
+   "color": "DodgerBlue",
+   "font": {
+    "color": "white"
+   }
+  },
+  "VOCAB": {
+   "classifierName": "Vocabulary",
+   "color": "Gold",
+   "font": {
+    "color": "black"
+   }
+  },
+  "NUM": {
+   "classifierName": "Numbers and Counting",
+   "color": "Teal",
+   "font": {
+    "color": "white"
+   }
+  },
+  "CULT": {
+   "classifierName": "Culture and Values",
+   "color": "DarkOrchid",
+   "font": {
+    "color": "white"
+   }
+  },
+  "HIST": {
+   "classifierName": "History and Sovereignty",
+   "color": "Crimson",
+   "font": {
+    "color": "white"
+   }
+  },
+  "REV": {
+   "classifierName": "Language Revitalization",
+   "color": "DarkGreen",
+   "font": {
+    "color": "white"
+   }
+  },
+  "CUIS": {
+   "classifierName": "Indigenous Cuisine (AIS 130)",
+   "color": "Chocolate",
+   "font": {
+    "color": "white"
+   }
+  },
+  "LANG": {
+   "classifierName": "Assessment and Proficiency",
+   "color": "MediumPurple",
+   "font": {
+    "color": "white"
+   }
+  }
+ },
+ "nodes": [
+  {
+   "id": 1,
+   "label": "Ojibwe Language Overview",
+   "group": "FOUND",
+   "shape": "box"
+  },
+  {
+   "id": 2,
+   "label": "Double Vowel Orthography",
+   "group": "FOUND"
+  },
+  {
+   "id": 3,
+   "label": "Long and Short Vowels",
+   "group": "FOUND"
+  },
+  {
+   "id": 4,
+   "label": "Glottal Stop",
+   "group": "FOUND"
+  },
+  {
+   "id": 5,
+   "label": "Ojibwe Dialects",
+   "group": "FOUND"
+  },
+  {
+   "id": 6,
+   "label": "Language Revitalization",
+   "group": "REV"
+  },
+  {
+   "id": 7,
+   "label": "Learner Responsibilities",
+   "group": "CULT"
+  },
+  {
+   "id": 8,
+   "label": "Public and Restricted Knowledge",
+   "group": "CULT"
+  },
+  {
+   "id": 9,
+   "label": "Using the Ojibwe People's Dictionary",
+   "group": "FOUND"
+  },
+  {
+   "id": 10,
+   "label": "The Ojibwe Greeting Aaniin And Its Relational Meaning",
+   "group": "GREET"
+  },
+  {
+   "id": 11,
+   "label": "The Alternative Greeting Boozhoo",
+   "group": "GREET"
+  },
+  {
+   "id": 12,
+   "label": "Names And Introductions",
+   "group": "GREET"
+  },
+  {
+   "id": 13,
+   "label": "Responses",
+   "group": "GREET"
+  },
+  {
+   "id": 14,
+   "label": "Thank You",
+   "group": "GREET"
+  },
+  {
+   "id": 15,
+   "label": "Farewell",
+   "group": "GREET"
+  },
+  {
+   "id": 16,
+   "label": "Yes / No",
+   "group": "GREET"
+  },
+  {
+   "id": 17,
+   "label": "Dodem Vocabulary — The 7 Original Clans",
+   "group": "GREET"
+  },
+  {
+   "id": 18,
+   "label": "Personal Pronouns",
+   "group": "GREET"
+  },
+  {
+   "id": 19,
+   "label": "The Verb Anishinaabe As Identity Statement",
+   "group": "GREET"
+  },
+  {
+   "id": 20,
+   "label": "Where Are You From? Aandi Wenjibaayan?",
+   "group": "GREET"
+  },
+  {
+   "id": 21,
+   "label": "Numbers 1–5",
+   "group": "GREET"
+  },
+  {
+   "id": 22,
+   "label": "Numbers 1–10",
+   "group": "NUM"
+  },
+  {
+   "id": 23,
+   "label": "Numbers 11–20 And Tens To 100",
+   "group": "NUM"
+  },
+  {
+   "id": 24,
+   "label": "The Word For 1,000",
+   "group": "NUM"
+  },
+  {
+   "id": 25,
+   "label": "Color Terms And Their Animate/inanimate Verb Forms",
+   "group": "NUM"
+  },
+  {
+   "id": 26,
+   "label": "The Animate/inanimate Distinction — What It Is And What It A",
+   "group": "NUM"
+  },
+  {
+   "id": 27,
+   "label": "Animate Plurals",
+   "group": "NUM"
+  },
+  {
+   "id": 28,
+   "label": "Inanimate Plurals",
+   "group": "NUM"
+  },
+  {
+   "id": 29,
+   "label": "Demonstratives",
+   "group": "NUM"
+  },
+  {
+   "id": 30,
+   "label": "Quantity Expressions",
+   "group": "NUM"
+  },
+  {
+   "id": 31,
+   "label": "Colors As Verbs",
+   "group": "NUM"
+  },
+  {
+   "id": 32,
+   "label": "Wild Rice Vocabulary",
+   "group": "NUM"
+  },
+  {
+   "id": 33,
+   "label": "Basic Adjective-noun Agreement",
+   "group": "NUM"
+  },
+  {
+   "id": 34,
+   "label": "Counting Things",
+   "group": "NUM"
+  },
+  {
+   "id": 35,
+   "label": "The Verb \"to Be [color]\"",
+   "group": "NUM"
+  },
+  {
+   "id": 36,
+   "label": "What Is A VAI Verb? Verb Animate Intransitive Explained",
+   "group": "GRAM"
+  },
+  {
+   "id": 37,
+   "label": "First, Second, And Third Person VAI Conjugation",
+   "group": "GRAM"
+  },
+  {
+   "id": 38,
+   "label": "Daily Activity Verbs",
+   "group": "GRAM"
+  },
+  {
+   "id": 39,
+   "label": "Morning And Evening Expressions",
+   "group": "GRAM"
+  },
+  {
+   "id": 40,
+   "label": "Telling Time With The Sun",
+   "group": "GRAM"
+  },
+  {
+   "id": 41,
+   "label": "Food Vocabulary",
+   "group": "GRAM"
+  },
+  {
+   "id": 42,
+   "label": "Home Vocabulary",
+   "group": "GRAM"
+  },
+  {
+   "id": 43,
+   "label": "Travel Verbs",
+   "group": "GRAM"
+  },
+  {
+   "id": 44,
+   "label": "The Prefix Bi- Vs. O",
+   "group": "GRAM"
+  },
+  {
+   "id": 45,
+   "label": "Questions",
+   "group": "GRAM"
+  },
+  {
+   "id": 46,
+   "label": "Negation",
+   "group": "GRAM"
+  },
+  {
+   "id": 47,
+   "label": "Future Tense Preview",
+   "group": "GRAM"
+  },
+  {
+   "id": 48,
+   "label": "Body Part Vocabulary",
+   "group": "VOCAB"
+  },
+  {
+   "id": 49,
+   "label": "Health Vocabulary",
+   "group": "VOCAB"
+  },
+  {
+   "id": 50,
+   "label": "Pain Expressions",
+   "group": "VOCAB"
+  },
+  {
+   "id": 51,
+   "label": "Kinship Terms",
+   "group": "VOCAB"
+  },
+  {
+   "id": 52,
+   "label": "Possession With Body Parts",
+   "group": "VOCAB"
+  },
+  {
+   "id": 53,
+   "label": "The Verb Mino-ayaa And Its Conjugations",
+   "group": "VOCAB"
+  },
+  {
+   "id": 54,
+   "label": "Questions About Health",
+   "group": "VOCAB"
+  },
+  {
+   "id": 55,
+   "label": "The Concept Of Minobimaadiziwin",
+   "group": "VOCAB"
+  },
+  {
+   "id": 56,
+   "label": "Plant Medicine Vocabulary",
+   "group": "VOCAB"
+  },
+  {
+   "id": 57,
+   "label": "The Midewiwin And Its Role In Ojibwe Society",
+   "group": "VOCAB"
+  },
+  {
+   "id": 58,
+   "label": "Simple Medical/health Dialogue",
+   "group": "VOCAB"
+  },
+  {
+   "id": 59,
+   "label": "Boarding School History And Language Loss",
+   "group": "VOCAB"
+  },
+  {
+   "id": 60,
+   "label": "The Seven Grandfather Teachings In Ojibwe And English",
+   "group": "CULT"
+  },
+  {
+   "id": 61,
+   "label": "Abstract Noun Vocabulary",
+   "group": "CULT"
+  },
+  {
+   "id": 62,
+   "label": "VAI Verbs Derived From Virtue Concepts",
+   "group": "CULT"
+  },
+  {
+   "id": 63,
+   "label": "How To Say \"I Have/practice \" In Ojibwe",
+   "group": "CULT"
+  },
+  {
+   "id": 64,
+   "label": "Community And Social Responsibility Vocabulary",
+   "group": "CULT"
+  },
+  {
+   "id": 65,
+   "label": "Proverbs And Traditional Sayings",
+   "group": "CULT"
+  },
+  {
+   "id": 66,
+   "label": "The Concept Of Debwewin",
+   "group": "CULT"
+  },
+  {
+   "id": 67,
+   "label": "Application Of Teachings To Language Learning",
+   "group": "CULT"
+  },
+  {
+   "id": 68,
+   "label": "Contemporary Uses Of The Teachings In Tribal Governance",
+   "group": "CULT"
+  },
+  {
+   "id": 69,
+   "label": "Contrastive Values — What Happens When A Teaching Is Abused",
+   "group": "CULT"
+  },
+  {
+   "id": 70,
+   "label": "Extended Sentence Construction",
+   "group": "CULT"
+  },
+  {
+   "id": 71,
+   "label": "First Person Plural Inclusive",
+   "group": "CULT"
+  },
+  {
+   "id": 72,
+   "label": "The Four Seasons In Ojibwe",
+   "group": "VOCAB"
+  },
+  {
+   "id": 73,
+   "label": "The Thirteen Moon Names",
+   "group": "VOCAB"
+  },
+  {
+   "id": 74,
+   "label": "Weather Vocabulary And Weather Verbs",
+   "group": "VOCAB"
+  },
+  {
+   "id": 75,
+   "label": "Celestial Vocabulary",
+   "group": "VOCAB"
+  },
+  {
+   "id": 76,
+   "label": "The Giizis System For Tracking Time",
+   "group": "VOCAB"
+  },
+  {
+   "id": 77,
+   "label": "Days Of The Week",
+   "group": "VOCAB"
+  },
+  {
+   "id": 78,
+   "label": "Nature Vocabulary",
+   "group": "VOCAB"
+  },
+  {
+   "id": 79,
+   "label": "The Four Sacred Elements In Anishinaabe Tradition",
+   "group": "VOCAB"
+  },
+  {
+   "id": 80,
+   "label": "Directional Vocabulary",
+   "group": "VOCAB"
+  },
+  {
+   "id": 81,
+   "label": "Season-related VAI Verbs",
+   "group": "VOCAB"
+  },
+  {
+   "id": 82,
+   "label": "VII Verbs",
+   "group": "VOCAB"
+  },
+  {
+   "id": 83,
+   "label": "Environmental Vocabulary For Contemporary Issues",
+   "group": "VOCAB"
+  },
+  {
+   "id": 84,
+   "label": "Storytelling Vocabulary",
+   "group": "CULT"
+  },
+  {
+   "id": 85,
+   "label": "The Trickster Figure",
+   "group": "CULT"
+  },
+  {
+   "id": 86,
+   "label": "Story Structure Phrases",
+   "group": "CULT"
+  },
+  {
+   "id": 87,
+   "label": "Ceremony Vocabulary",
+   "group": "CULT"
+  },
+  {
+   "id": 88,
+   "label": "Healing Vocabulary",
+   "group": "CULT"
+  },
+  {
+   "id": 89,
+   "label": "Community Gathering",
+   "group": "CULT"
+  },
+  {
+   "id": 90,
+   "label": "Songs As Language",
+   "group": "CULT"
+  },
+  {
+   "id": 91,
+   "label": "The Concept Of Bimaadizi In Extended Context",
+   "group": "CULT"
+  },
+  {
+   "id": 92,
+   "label": "Narrative Tense",
+   "group": "CULT"
+  },
+  {
+   "id": 93,
+   "label": "Evidentials And Hearsay Markers",
+   "group": "CULT"
+  },
+  {
+   "id": 94,
+   "label": "Dreams And Visions",
+   "group": "CULT"
+  },
+  {
+   "id": 95,
+   "label": "Contemporary Healing",
+   "group": "CULT"
+  },
+  {
+   "id": 96,
+   "label": "Land Vocabulary",
+   "group": "HIST"
+  },
+  {
+   "id": 97,
+   "label": "Map Vocabulary",
+   "group": "HIST"
+  },
+  {
+   "id": 98,
+   "label": "Treaty Vocabulary",
+   "group": "HIST"
+  },
+  {
+   "id": 99,
+   "label": "Sovereignty Vocabulary",
+   "group": "HIST"
+  },
+  {
+   "id": 100,
+   "label": "Rights Vocabulary",
+   "group": "HIST"
+  },
+  {
+   "id": 101,
+   "label": "The Verb Bi-waabandan",
+   "group": "HIST"
+  },
+  {
+   "id": 102,
+   "label": "First Person Plural Possessives",
+   "group": "HIST"
+  },
+  {
+   "id": 103,
+   "label": "Place Names",
+   "group": "HIST"
+  },
+  {
+   "id": 104,
+   "label": "Seasonal Gathering Vocabulary",
+   "group": "HIST"
+  },
+  {
+   "id": 105,
+   "label": "Review Of All Four Verb Classes",
+   "group": "HIST"
+  },
+  {
+   "id": 106,
+   "label": "Year-end Review Vocabulary",
+   "group": "HIST"
+  },
+  {
+   "id": 107,
+   "label": "The Concept Anishinaabe Chi-mookomaan-akiing",
+   "group": "HIST"
+  },
+  {
+   "id": 108,
+   "label": "Land Acknowledgment As Language Practice",
+   "group": "HIST"
+  },
+  {
+   "id": 109,
+   "label": "Future Tense And Hopes",
+   "group": "HIST"
+  },
+  {
+   "id": 110,
+   "label": "AIS 130 Outcome 1",
+   "group": "CUIS"
+  },
+  {
+   "id": 111,
+   "label": "AIS 130 Outcome 2",
+   "group": "CUIS"
+  },
+  {
+   "id": 112,
+   "label": "AIS 130 Outcome 3",
+   "group": "CUIS"
+  },
+  {
+   "id": 113,
+   "label": "AIS 130 Outcome 4",
+   "group": "CUIS"
+  },
+  {
+   "id": 114,
+   "label": "AIS 130 Outcome 5",
+   "group": "CUIS"
+  },
+  {
+   "id": 115,
+   "label": "AIS 130 Outcome 6",
+   "group": "CUIS"
+  },
+  {
+   "id": 116,
+   "label": "AIS 130 Outcome 7",
+   "group": "CUIS"
+  },
+  {
+   "id": 117,
+   "label": "AIS 130 Outcome 8",
+   "group": "CUIS"
+  },
+  {
+   "id": 118,
+   "label": "AIS 130 Outcome 9",
+   "group": "CUIS"
+  },
+  {
+   "id": 119,
+   "label": "AIS 130 Outcome 10",
+   "group": "CUIS"
+  },
+  {
+   "id": 120,
+   "label": "Cuisine Lesson 1 Naming Our Foods",
+   "group": "CUIS"
+  },
+  {
+   "id": 121,
+   "label": "Cuisine Lesson 2 Eating and Not Eating",
+   "group": "CUIS"
+  },
+  {
+   "id": 122,
+   "label": "Cuisine Lesson 3 Where Our Food Comes From",
+   "group": "CUIS"
+  },
+  {
+   "id": 123,
+   "label": "Cuisine Lesson 4 Berries and Fruit",
+   "group": "CUIS"
+  },
+  {
+   "id": 124,
+   "label": "Cuisine Lesson 5 Plants, Medicine and Offerings",
+   "group": "CUIS"
+  },
+  {
+   "id": 125,
+   "label": "Cuisine Lesson 6 Taking Only What We Need",
+   "group": "CUIS"
+  },
+  {
+   "id": 126,
+   "label": "Cuisine Lesson 7 Manoomin: Wild Rice",
+   "group": "CUIS"
+  },
+  {
+   "id": 127,
+   "label": "Cuisine Lesson 8 Mandaamin and the Three Sisters",
+   "group": "CUIS"
+  },
+  {
+   "id": 128,
+   "label": "Cuisine Lesson 9 Planting and Tending",
+   "group": "CUIS"
+  },
+  {
+   "id": 129,
+   "label": "Cuisine Lesson 10 Deer, Moose and Meat",
+   "group": "CUIS"
+  },
+  {
+   "id": 130,
+   "label": "Cuisine Lesson 11 Fish and Fishing",
+   "group": "CUIS"
+  },
+  {
+   "id": 131,
+   "label": "Cuisine Lesson 12 Using the Whole Animal",
+   "group": "CUIS"
+  },
+  {
+   "id": 132,
+   "label": "Cuisine Lesson 13 Moons and Seasons of Food",
+   "group": "CUIS"
+  },
+  {
+   "id": 133,
+   "label": "Cuisine Lesson 14 Maple Sugar",
+   "group": "CUIS"
+  },
+  {
+   "id": 134,
+   "label": "Cuisine Lesson 15 Preserving and Storing Food",
+   "group": "CUIS"
+  },
+  {
+   "id": 135,
+   "label": "Cuisine Lesson 16 In the Kitchen",
+   "group": "CUIS"
+  },
+  {
+   "id": 136,
+   "label": "Cuisine Lesson 17 Following a Recipe",
+   "group": "CUIS"
+  },
+  {
+   "id": 137,
+   "label": "Cuisine Lesson 18 Cooking Day",
+   "group": "CUIS"
+  },
+  {
+   "id": 138,
+   "label": "Cuisine Lesson 19 Feasting and Hospitality",
+   "group": "CUIS"
+  },
+  {
+   "id": 139,
+   "label": "Cuisine Lesson 20 Food and Ceremony",
+   "group": "CUIS"
+  },
+  {
+   "id": 140,
+   "label": "Cuisine Lesson 21 Food Stories",
+   "group": "CUIS"
+  },
+  {
+   "id": 141,
+   "label": "Cuisine Lesson 22 Treaties and Food Rights",
+   "group": "CUIS"
+  },
+  {
+   "id": 142,
+   "label": "Cuisine Lesson 23 Rations and Removal",
+   "group": "CUIS"
+  },
+  {
+   "id": 143,
+   "label": "Cuisine Lesson 24 Food at Boarding Schools",
+   "group": "CUIS"
+  },
+  {
+   "id": 144,
+   "label": "Cuisine Lesson 25 Food Sovereignty",
+   "group": "CUIS"
+  },
+  {
+   "id": 145,
+   "label": "Cuisine Lesson 26 Seeds and Seed Keepers",
+   "group": "CUIS"
+  },
+  {
+   "id": 146,
+   "label": "Cuisine Lesson 27 Our Food Story: Presenting",
+   "group": "CUIS"
+  },
+  {
+   "id": 147,
+   "label": "Mid-Year Exam",
+   "group": "LANG"
+  },
+  {
+   "id": 148,
+   "label": "End-of-Year Exam",
+   "group": "LANG"
+  },
+  {
+   "id": 149,
+   "label": "ACTFL Proficiency Scale",
+   "group": "LANG"
+  },
+  {
+   "id": 150,
+   "label": "Self-Assessment Tool",
+   "group": "LANG"
+  },
+  {
+   "id": 151,
+   "label": "Exit Ticket Language Objectives",
+   "group": "LANG"
+  }
+ ],
+ "edges": [
+  {
+   "from": 2,
+   "to": 1
+  },
+  {
+   "from": 3,
+   "to": 2
+  },
+  {
+   "from": 4,
+   "to": 2
+  },
+  {
+   "from": 5,
+   "to": 1
+  },
+  {
+   "from": 6,
+   "to": 1
+  },
+  {
+   "from": 7,
+   "to": 1
+  },
+  {
+   "from": 8,
+   "to": 7
+  },
+  {
+   "from": 9,
+   "to": 2
+  },
+  {
+   "from": 10,
+   "to": 3
+  },
+  {
+   "from": 10,
+   "to": 4
+  },
+  {
+   "from": 11,
+   "to": 10
+  },
+  {
+   "from": 12,
+   "to": 10
+  },
+  {
+   "from": 13,
+   "to": 10
+  },
+  {
+   "from": 13,
+   "to": 12
+  },
+  {
+   "from": 14,
+   "to": 10
+  },
+  {
+   "from": 15,
+   "to": 10
+  },
+  {
+   "from": 16,
+   "to": 10
+  },
+  {
+   "from": 16,
+   "to": 15
+  },
+  {
+   "from": 17,
+   "to": 10
+  },
+  {
+   "from": 18,
+   "to": 10
+  },
+  {
+   "from": 19,
+   "to": 10
+  },
+  {
+   "from": 19,
+   "to": 18
+  },
+  {
+   "from": 20,
+   "to": 10
+  },
+  {
+   "from": 21,
+   "to": 10
+  },
+  {
+   "from": 22,
+   "to": 16
+  },
+  {
+   "from": 22,
+   "to": 1
+  },
+  {
+   "from": 23,
+   "to": 22
+  },
+  {
+   "from": 24,
+   "to": 22
+  },
+  {
+   "from": 25,
+   "to": 24
+  },
+  {
+   "from": 25,
+   "to": 22
+  },
+  {
+   "from": 26,
+   "to": 22
+  },
+  {
+   "from": 27,
+   "to": 22
+  },
+  {
+   "from": 28,
+   "to": 27
+  },
+  {
+   "from": 28,
+   "to": 22
+  },
+  {
+   "from": 29,
+   "to": 22
+  },
+  {
+   "from": 30,
+   "to": 22
+  },
+  {
+   "from": 31,
+   "to": 22
+  },
+  {
+   "from": 31,
+   "to": 30
+  },
+  {
+   "from": 32,
+   "to": 22
+  },
+  {
+   "from": 33,
+   "to": 22
+  },
+  {
+   "from": 34,
+   "to": 33
+  },
+  {
+   "from": 34,
+   "to": 22
+  },
+  {
+   "from": 35,
+   "to": 22
+  },
+  {
+   "from": 36,
+   "to": 1
+  },
+  {
+   "from": 36,
+   "to": 29
+  },
+  {
+   "from": 37,
+   "to": 36
+  },
+  {
+   "from": 38,
+   "to": 36
+  },
+  {
+   "from": 39,
+   "to": 36
+  },
+  {
+   "from": 39,
+   "to": 38
+  },
+  {
+   "from": 40,
+   "to": 36
+  },
+  {
+   "from": 41,
+   "to": 36
+  },
+  {
+   "from": 42,
+   "to": 41
+  },
+  {
+   "from": 42,
+   "to": 36
+  },
+  {
+   "from": 43,
+   "to": 36
+  },
+  {
+   "from": 44,
+   "to": 36
+  },
+  {
+   "from": 45,
+   "to": 36
+  },
+  {
+   "from": 45,
+   "to": 44
+  },
+  {
+   "from": 46,
+   "to": 36
+  },
+  {
+   "from": 47,
+   "to": 36
+  },
+  {
+   "from": 48,
+   "to": 1
+  },
+  {
+   "from": 48,
+   "to": 42
+  },
+  {
+   "from": 49,
+   "to": 48
+  },
+  {
+   "from": 50,
+   "to": 48
+  },
+  {
+   "from": 51,
+   "to": 48
+  },
+  {
+   "from": 51,
+   "to": 50
+  },
+  {
+   "from": 52,
+   "to": 48
+  },
+  {
+   "from": 53,
+   "to": 48
+  },
+  {
+   "from": 54,
+   "to": 48
+  },
+  {
+   "from": 54,
+   "to": 53
+  },
+  {
+   "from": 55,
+   "to": 48
+  },
+  {
+   "from": 56,
+   "to": 48
+  },
+  {
+   "from": 57,
+   "to": 48
+  },
+  {
+   "from": 57,
+   "to": 56
+  },
+  {
+   "from": 58,
+   "to": 48
+  },
+  {
+   "from": 59,
+   "to": 48
+  },
+  {
+   "from": 60,
+   "to": 1
+  },
+  {
+   "from": 60,
+   "to": 54
+  },
+  {
+   "from": 61,
+   "to": 60
+  },
+  {
+   "from": 62,
+   "to": 60
+  },
+  {
+   "from": 63,
+   "to": 60
+  },
+  {
+   "from": 63,
+   "to": 62
+  },
+  {
+   "from": 64,
+   "to": 60
+  },
+  {
+   "from": 65,
+   "to": 60
+  },
+  {
+   "from": 66,
+   "to": 65
+  },
+  {
+   "from": 66,
+   "to": 60
+  },
+  {
+   "from": 67,
+   "to": 60
+  },
+  {
+   "from": 68,
+   "to": 60
+  },
+  {
+   "from": 69,
+   "to": 60
+  },
+  {
+   "from": 69,
+   "to": 68
+  },
+  {
+   "from": 70,
+   "to": 60
+  },
+  {
+   "from": 71,
+   "to": 60
+  },
+  {
+   "from": 72,
+   "to": 1
+  },
+  {
+   "from": 72,
+   "to": 66
+  },
+  {
+   "from": 73,
+   "to": 72
+  },
+  {
+   "from": 74,
+   "to": 72
+  },
+  {
+   "from": 75,
+   "to": 72
+  },
+  {
+   "from": 75,
+   "to": 74
+  },
+  {
+   "from": 76,
+   "to": 72
+  },
+  {
+   "from": 77,
+   "to": 72
+  },
+  {
+   "from": 78,
+   "to": 72
+  },
+  {
+   "from": 78,
+   "to": 77
+  },
+  {
+   "from": 79,
+   "to": 72
+  },
+  {
+   "from": 80,
+   "to": 72
+  },
+  {
+   "from": 81,
+   "to": 72
+  },
+  {
+   "from": 81,
+   "to": 80
+  },
+  {
+   "from": 82,
+   "to": 72
+  },
+  {
+   "from": 83,
+   "to": 72
+  },
+  {
+   "from": 84,
+   "to": 1
+  },
+  {
+   "from": 84,
+   "to": 78
+  },
+  {
+   "from": 85,
+   "to": 84
+  },
+  {
+   "from": 86,
+   "to": 84
+  },
+  {
+   "from": 87,
+   "to": 84
+  },
+  {
+   "from": 87,
+   "to": 86
+  },
+  {
+   "from": 88,
+   "to": 84
+  },
+  {
+   "from": 89,
+   "to": 84
+  },
+  {
+   "from": 90,
+   "to": 89
+  },
+  {
+   "from": 90,
+   "to": 84
+  },
+  {
+   "from": 91,
+   "to": 84
+  },
+  {
+   "from": 92,
+   "to": 84
+  },
+  {
+   "from": 93,
+   "to": 84
+  },
+  {
+   "from": 93,
+   "to": 92
+  },
+  {
+   "from": 94,
+   "to": 84
+  },
+  {
+   "from": 95,
+   "to": 84
+  },
+  {
+   "from": 96,
+   "to": 1
+  },
+  {
+   "from": 96,
+   "to": 90
+  },
+  {
+   "from": 97,
+   "to": 96
+  },
+  {
+   "from": 98,
+   "to": 96
+  },
+  {
+   "from": 99,
+   "to": 96
+  },
+  {
+   "from": 99,
+   "to": 98
+  },
+  {
+   "from": 100,
+   "to": 96
+  },
+  {
+   "from": 101,
+   "to": 96
+  },
+  {
+   "from": 102,
+   "to": 96
+  },
+  {
+   "from": 102,
+   "to": 101
+  },
+  {
+   "from": 103,
+   "to": 96
+  },
+  {
+   "from": 104,
+   "to": 96
+  },
+  {
+   "from": 105,
+   "to": 96
+  },
+  {
+   "from": 105,
+   "to": 104
+  },
+  {
+   "from": 106,
+   "to": 96
+  },
+  {
+   "from": 107,
+   "to": 96
+  },
+  {
+   "from": 108,
+   "to": 96
+  },
+  {
+   "from": 108,
+   "to": 107
+  },
+  {
+   "from": 109,
+   "to": 96
+  },
+  {
+   "from": 110,
+   "to": 10
+  },
+  {
+   "from": 111,
+   "to": 10
+  },
+  {
+   "from": 112,
+   "to": 10
+  },
+  {
+   "from": 113,
+   "to": 10
+  },
+  {
+   "from": 114,
+   "to": 10
+  },
+  {
+   "from": 115,
+   "to": 10
+  },
+  {
+   "from": 116,
+   "to": 10
+  },
+  {
+   "from": 117,
+   "to": 10
+  },
+  {
+   "from": 118,
+   "to": 10
+  },
+  {
+   "from": 119,
+   "to": 10
+  },
+  {
+   "from": 120,
+   "to": 10
+  },
+  {
+   "from": 120,
+   "to": 116
+  },
+  {
+   "from": 120,
+   "to": 22
+  },
+  {
+   "from": 121,
+   "to": 113
+  },
+  {
+   "from": 121,
+   "to": 36
+  },
+  {
+   "from": 122,
+   "to": 72
+  },
+  {
+   "from": 122,
+   "to": 116
+  },
+  {
+   "from": 122,
+   "to": 22
+  },
+  {
+   "from": 123,
+   "to": 115
+  },
+  {
+   "from": 123,
+   "to": 22
+  },
+  {
+   "from": 124,
+   "to": 48
+  },
+  {
+   "from": 124,
+   "to": 114
+  },
+  {
+   "from": 124,
+   "to": 60
+  },
+  {
+   "from": 125,
+   "to": 114
+  },
+  {
+   "from": 125,
+   "to": 36
+  },
+  {
+   "from": 125,
+   "to": 60
+  },
+  {
+   "from": 126,
+   "to": 72
+  },
+  {
+   "from": 126,
+   "to": 112
+  },
+  {
+   "from": 127,
+   "to": 115
+  },
+  {
+   "from": 127,
+   "to": 22
+  },
+  {
+   "from": 128,
+   "to": 72
+  },
+  {
+   "from": 128,
+   "to": 115
+  },
+  {
+   "from": 128,
+   "to": 36
+  },
+  {
+   "from": 129,
+   "to": 115
+  },
+  {
+   "from": 129,
+   "to": 36
+  },
+  {
+   "from": 129,
+   "to": 22
+  },
+  {
+   "from": 130,
+   "to": 72
+  },
+  {
+   "from": 130,
+   "to": 115
+  },
+  {
+   "from": 130,
+   "to": 22
+  },
+  {
+   "from": 131,
+   "to": 114
+  },
+  {
+   "from": 131,
+   "to": 60
+  },
+  {
+   "from": 132,
+   "to": 72
+  },
+  {
+   "from": 132,
+   "to": 116
+  },
+  {
+   "from": 133,
+   "to": 72
+  },
+  {
+   "from": 133,
+   "to": 114
+  },
+  {
+   "from": 134,
+   "to": 72
+  },
+  {
+   "from": 134,
+   "to": 114
+  },
+  {
+   "from": 134,
+   "to": 36
+  },
+  {
+   "from": 135,
+   "to": 113
+  },
+  {
+   "from": 135,
+   "to": 36
+  },
+  {
+   "from": 136,
+   "to": 113
+  },
+  {
+   "from": 136,
+   "to": 36
+  },
+  {
+   "from": 137,
+   "to": 48
+  },
+  {
+   "from": 137,
+   "to": 113
+  },
+  {
+   "from": 137,
+   "to": 36
+  },
+  {
+   "from": 138,
+   "to": 112
+  },
+  {
+   "from": 138,
+   "to": 10
+  },
+  {
+   "from": 138,
+   "to": 60
+  },
+  {
+   "from": 139,
+   "to": 112
+  },
+  {
+   "from": 139,
+   "to": 60
+  },
+  {
+   "from": 140,
+   "to": 112
+  },
+  {
+   "from": 140,
+   "to": 84
+  },
+  {
+   "from": 141,
+   "to": 96
+  },
+  {
+   "from": 141,
+   "to": 110
+  },
+  {
+   "from": 142,
+   "to": 96
+  },
+  {
+   "from": 142,
+   "to": 117
+  },
+  {
+   "from": 143,
+   "to": 96
+  },
+  {
+   "from": 143,
+   "to": 117
+  },
+  {
+   "from": 144,
+   "to": 96
+  },
+  {
+   "from": 144,
+   "to": 111
+  },
+  {
+   "from": 145,
+   "to": 96
+  },
+  {
+   "from": 145,
+   "to": 118
+  },
+  {
+   "from": 146,
+   "to": 96
+  },
+  {
+   "from": 146,
+   "to": 10
+  },
+  {
+   "from": 146,
+   "to": 119
+  },
+  {
+   "from": 147,
+   "to": 48
+  },
+  {
+   "from": 148,
+   "to": 96
+  },
+  {
+   "from": 148,
+   "to": 147
+  },
+  {
+   "from": 149,
+   "to": 147
+  },
+  {
+   "from": 150,
+   "to": 147
+  },
+  {
+   "from": 151,
+   "to": 10
+  }
+ ]
+}

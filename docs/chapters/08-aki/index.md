@@ -227,3 +227,30 @@ By the end of Chapter 8, I can:
 
 *Previous: [Chapter 7](../07-mino-bimaatisiiwin/index.md) | End-of-Year: [End-of-Year Exam](../../exams/endofyear.md)*  
 *Quiz: [Chapter 8 Quiz](quiz.md)*
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 22 — Treaties and Food Rights](../../cuisine/lessons/22-treaties-and-food-rights.md)
+    - [Lesson 23 — Rations and Removal](../../cuisine/lessons/23-rations-and-removal.md)
+    - [Lesson 24 — Food at Boarding Schools](../../cuisine/lessons/24-food-at-boarding-schools.md)
+    - [Lesson 25 — Food Sovereignty](../../cuisine/lessons/25-food-sovereignty.md)
+    - [Lesson 26 — Seeds and Seed Keepers](../../cuisine/lessons/26-seeds-and-seed-keepers.md)
+    - [Lesson 27 — Our Food Story: Presenting](../../cuisine/lessons/27-our-food-story-presenting.md)
+
+**Language objectives for this chapter:**
+
+- I can say 'our land' with gidakiminaan.
+- I can name a food protected by a treaty.
+- I can say that we will garden (giwii-gitigemin).
+
+## Exit Ticket
+
+Rate your confidence and the language objectives above, then flag anything that seems incorrect. Your answers help the teacher decide what to reteach and help community reviewers find errors.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=08-aki&lang=Ojibwe&obj=say%20%27our%20land%27%20with%20gidakiminaan%7Cname%20a%20food%20protected%20by%20a%20treaty%7Csay%20that%20we%20will%20garden%20%28giwii-gitigemin%29&ais=AIS%20130%20%C2%B7%20Outcomes%202%2C%208&title=Aki&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=say%20%27our%20land%27%20with%20gidakiminaan%7Cname%20a%20food%20protected%20by%20a%20treaty%7Csay%20that%20we%20will%20garden%20%28giwii-gitigemin%29&ais=AIS%20130%20%C2%B7%20Outcomes%202%2C%208" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=08-aki&lang=Ojibwe&obj=say%20%27our%20land%27%20with%20gidakiminaan%7Cname%20a%20food%20protected%20by%20a%20treaty%7Csay%20that%20we%20will%20garden%20%28giwii-gitigemin%29&ais=AIS%20130%20%C2%B7%20Outcomes%202%2C%208&title=Aki&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=say%20%27our%20land%27%20with%20gidakiminaan%7Cname%20a%20food%20protected%20by%20a%20treaty%7Csay%20that%20we%20will%20garden%20%28giwii-gitigemin%29&ais=AIS%20130%20%C2%B7%20Outcomes%202%2C%208){ .md-button }

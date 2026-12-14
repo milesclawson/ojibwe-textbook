@@ -190,3 +190,25 @@ By the end of Chapter 7, I can:
 
 *Previous: [Chapter 6](../06-giizis/index.md) | Next: [Chapter 8 — Aki](../08-aki/index.md)*  
 *Quiz: [Chapter 7 Quiz](quiz.md)*
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 21 — Food Stories](../../cuisine/lessons/21-food-stories.md)
+
+**Language objectives for this chapter:**
+
+- I can say that an elder tells a story (aadizookaan).
+- I can name a food in a story.
+- I can say that I am listening (bizindan).
+
+## Exit Ticket
+
+Rate your confidence and the language objectives above, then flag anything that seems incorrect. Your answers help the teacher decide what to reteach and help community reviewers find errors.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=07-mino-bimaatisiiwin&lang=Ojibwe&obj=say%20that%20an%20elder%20tells%20a%20story%20%28aadizookaan%29%7Cname%20a%20food%20in%20a%20story%7Csay%20that%20I%20am%20listening%20%28bizindan%29&ais=AIS%20130%20%C2%B7%20Outcome%203&title=Mino-bimaatisiiwin&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=say%20that%20an%20elder%20tells%20a%20story%20%28aadizookaan%29%7Cname%20a%20food%20in%20a%20story%7Csay%20that%20I%20am%20listening%20%28bizindan%29&ais=AIS%20130%20%C2%B7%20Outcome%203" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=07-mino-bimaatisiiwin&lang=Ojibwe&obj=say%20that%20an%20elder%20tells%20a%20story%20%28aadizookaan%29%7Cname%20a%20food%20in%20a%20story%7Csay%20that%20I%20am%20listening%20%28bizindan%29&ais=AIS%20130%20%C2%B7%20Outcome%203&title=Mino-bimaatisiiwin&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=say%20that%20an%20elder%20tells%20a%20story%20%28aadizookaan%29%7Cname%20a%20food%20in%20a%20story%7Csay%20that%20I%20am%20listening%20%28bizindan%29&ais=AIS%20130%20%C2%B7%20Outcome%203){ .md-button }

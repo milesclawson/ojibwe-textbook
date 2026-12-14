@@ -234,3 +234,27 @@ By the end of Chapter 1, I can:
 
 *Next: [Chapter 2 — Akiing: Numbers, Colors & Animate-Inanimate](../02-akiing/index.md)*  
 *Quiz: [Chapter 1 Quiz](quiz.md)*
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 1 — Naming Our Foods](../../cuisine/lessons/01-naming-our-foods.md)
+    - [Lesson 19 — Feasting and Hospitality](../../cuisine/lessons/19-feasting-and-hospitality.md)
+    - [Lesson 27 — Our Food Story: Presenting](../../cuisine/lessons/27-our-food-story-presenting.md)
+
+**Language objectives for this chapter:**
+
+- I can greet a guest and say my name before a meal.
+- I can thank someone who gives me food (miigwech).
+- I can name one food I could bring to a gathering.
+
+## Exit Ticket
+
+Rate your confidence and the language objectives above, then flag anything that seems incorrect. Your answers help the teacher decide what to reteach and help community reviewers find errors.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=01-aaniin&lang=Ojibwe&obj=greet%20a%20guest%20and%20say%20my%20name%20before%20a%20meal%7Cthank%20someone%20who%20gives%20me%20food%20%28miigwech%29%7Cname%20one%20food%20I%20could%20bring%20to%20a%20gathering&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%204&title=Aaniin&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=greet%20a%20guest%20and%20say%20my%20name%20before%20a%20meal%7Cthank%20someone%20who%20gives%20me%20food%20%28miigwech%29%7Cname%20one%20food%20I%20could%20bring%20to%20a%20gathering&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%204" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=01-aaniin&lang=Ojibwe&obj=greet%20a%20guest%20and%20say%20my%20name%20before%20a%20meal%7Cthank%20someone%20who%20gives%20me%20food%20%28miigwech%29%7Cname%20one%20food%20I%20could%20bring%20to%20a%20gathering&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%204&title=Aaniin&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=greet%20a%20guest%20and%20say%20my%20name%20before%20a%20meal%7Cthank%20someone%20who%20gives%20me%20food%20%28miigwech%29%7Cname%20one%20food%20I%20could%20bring%20to%20a%20gathering&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%204){ .md-button }
