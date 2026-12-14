@@ -195,3 +195,26 @@ By the end of Chapter 4, I can:
 
 *Previous: [Chapter 3](../03-bimaadizi/index.md) | Next: [Mid-Year Exam](../../exams/midyear.md) → [Chapter 5](../05-anishinaabe-bimaadiziwin/index.md)*  
 *Quiz: [Chapter 4 Quiz](quiz.md)*
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 5 — Plants, Medicine and Offerings](../../cuisine/lessons/05-plants-medicine-and-offerings.md)
+    - [Lesson 18 — Cooking Day](../../cuisine/lessons/18-cooking-day.md)
+
+**Language objectives for this chapter:**
+
+- I can name a plant medicine (mashkiki).
+- I can say that a relative eats with me.
+- I can say that something is good for my body.
+
+## Exit Ticket
+
+Rate your confidence and the language objectives above, then flag anything that seems incorrect. Your answers help the teacher decide what to reteach and help community reviewers find errors.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=04-indoodemen&lang=Ojibwe&obj=name%20a%20plant%20medicine%20%28mashkiki%29%7Csay%20that%20a%20relative%20eats%20with%20me%7Csay%20that%20something%20is%20good%20for%20my%20body&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%205&title=Indoodemen&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=name%20a%20plant%20medicine%20%28mashkiki%29%7Csay%20that%20a%20relative%20eats%20with%20me%7Csay%20that%20something%20is%20good%20for%20my%20body&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%205" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=04-indoodemen&lang=Ojibwe&obj=name%20a%20plant%20medicine%20%28mashkiki%29%7Csay%20that%20a%20relative%20eats%20with%20me%7Csay%20that%20something%20is%20good%20for%20my%20body&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%205&title=Indoodemen&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=name%20a%20plant%20medicine%20%28mashkiki%29%7Csay%20that%20a%20relative%20eats%20with%20me%7Csay%20that%20something%20is%20good%20for%20my%20body&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%205){ .md-button }

@@ -196,3 +196,32 @@ By the end of Chapter 3, I can:
 
 *Previous: [Chapter 2](../02-akiing/index.md) | Next: [Chapter 4 — Indoodemen](../04-indoodemen/index.md)*  
 *Quiz: [Chapter 3 Quiz](quiz.md)*
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 2 — Eating and Not Eating](../../cuisine/lessons/02-eating-and-not-eating.md)
+    - [Lesson 6 — Taking Only What We Need](../../cuisine/lessons/06-taking-only-what-we-need.md)
+    - [Lesson 9 — Planting and Tending](../../cuisine/lessons/09-planting-and-tending.md)
+    - [Lesson 10 — Deer, Moose and Meat](../../cuisine/lessons/10-deer-moose-and-meat.md)
+    - [Lesson 15 — Preserving and Storing Food](../../cuisine/lessons/15-preserving-and-storing-food.md)
+    - [Lesson 16 — In the Kitchen](../../cuisine/lessons/16-in-the-kitchen.md)
+    - [Lesson 17 — Following a Recipe](../../cuisine/lessons/17-following-a-recipe.md)
+    - [Lesson 18 — Cooking Day](../../cuisine/lessons/18-cooking-day.md)
+
+**Language objectives for this chapter:**
+
+- I can say that I eat, want to eat, or am hungry.
+- I can say that I am not eating.
+- I can name a kitchen tool.
+
+## Exit Ticket
+
+Rate your confidence and the language objectives above, then flag anything that seems incorrect. Your answers help the teacher decide what to reteach and help community reviewers find errors.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=03-bimaadizi&lang=Ojibwe&obj=say%20that%20I%20eat%2C%20want%20to%20eat%2C%20or%20am%20hungry%7Csay%20that%20I%20am%20not%20eating%7Cname%20a%20kitchen%20tool&ais=AIS%20130%20%C2%B7%20Outcome%204&title=Bimaadizi&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=say%20that%20I%20eat%2C%20want%20to%20eat%2C%20or%20am%20hungry%7Csay%20that%20I%20am%20not%20eating%7Cname%20a%20kitchen%20tool&ais=AIS%20130%20%C2%B7%20Outcome%204" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=03-bimaadizi&lang=Ojibwe&obj=say%20that%20I%20eat%2C%20want%20to%20eat%2C%20or%20am%20hungry%7Csay%20that%20I%20am%20not%20eating%7Cname%20a%20kitchen%20tool&ais=AIS%20130%20%C2%B7%20Outcome%204&title=Bimaadizi&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=say%20that%20I%20eat%2C%20want%20to%20eat%2C%20or%20am%20hungry%7Csay%20that%20I%20am%20not%20eating%7Cname%20a%20kitchen%20tool&ais=AIS%20130%20%C2%B7%20Outcome%204){ .md-button }

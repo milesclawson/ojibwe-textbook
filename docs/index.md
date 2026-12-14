@@ -27,7 +27,13 @@ This introductory course is designed for high school students with no prior Ojib
 | Section | Contents |
 |---------|----------|
 | [Pronunciation Guide](pronunciation.md) | Vowels, consonants, and special sounds of Double Vowel orthography |
+| [Start Here](start-here.md) | How the course works, step by step |
 | [Chapters 1–8](chapters/index.md) | Vocabulary, grammar, cultural context, morpheme analysis, and practice |
+| [Indigenous Cuisine](cuisine/index.md) | 27 lessons tied to AIS 130, with language objectives on every exit ticket |
+| [Pacing Guide](pacing-guide.md) | A session-by-session plan |
+| [MicroSims](sims/exit-ticket/index.md) | Interactive practice for greetings, clans, numbers and colors |
+| [Learning Graph](learning-graph/index.md) | The concept map for the course |
+| [FAQ](faq.md) | Common questions |
 | [Chapter Quizzes](chapters/01-aaniin/quiz.md) | 10 MC + 3 fill-in + 3 short-answer per chapter |
 | [Mid-Year Exam](exams/midyear.md) | Chapters 1–4 comprehensive exam with ACTFL rubric |
 | [End-of-Year Exam](exams/endofyear.md) | Chapters 5–8 comprehensive exam with ACTFL rubric |

@@ -168,3 +168,29 @@ By the end of Chapter 5, I can:
 
 *Previous: [Chapter 4](../04-indoodemen/index.md) | Next: [Chapter 6 — Giizis](../06-giizis/index.md)*  
 *Quiz: [Chapter 5 Quiz](quiz.md)*
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 5 — Plants, Medicine and Offerings](../../cuisine/lessons/05-plants-medicine-and-offerings.md)
+    - [Lesson 6 — Taking Only What We Need](../../cuisine/lessons/06-taking-only-what-we-need.md)
+    - [Lesson 12 — Using the Whole Animal](../../cuisine/lessons/12-using-the-whole-animal.md)
+    - [Lesson 19 — Feasting and Hospitality](../../cuisine/lessons/19-feasting-and-hospitality.md)
+    - [Lesson 20 — Food and Ceremony](../../cuisine/lessons/20-food-and-ceremony.md)
+
+**Language objectives for this chapter:**
+
+- I can say miigwech and gichi-miigwech and explain the difference.
+- I can name asemaa and say that someone offers tobacco.
+- I can explain a teaching that applies to sharing food.
+
+## Exit Ticket
+
+Rate your confidence and the language objectives above, then flag anything that seems incorrect. Your answers help the teacher decide what to reteach and help community reviewers find errors.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=05-anishinaabe-bimaadiziwin&lang=Ojibwe&obj=say%20miigwech%20and%20gichi-miigwech%20and%20explain%20the%20difference%7Cname%20asemaa%20and%20say%20that%20someone%20offers%20tobacco%7Cexplain%20a%20teaching%20that%20applies%20to%20sharing%20food&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%205&title=Anishinaabe-Bimaadiziwin&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=say%20miigwech%20and%20gichi-miigwech%20and%20explain%20the%20difference%7Cname%20asemaa%20and%20say%20that%20someone%20offers%20tobacco%7Cexplain%20a%20teaching%20that%20applies%20to%20sharing%20food&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%205" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=05-anishinaabe-bimaadiziwin&lang=Ojibwe&obj=say%20miigwech%20and%20gichi-miigwech%20and%20explain%20the%20difference%7Cname%20asemaa%20and%20say%20that%20someone%20offers%20tobacco%7Cexplain%20a%20teaching%20that%20applies%20to%20sharing%20food&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%205&title=Anishinaabe-Bimaadiziwin&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=say%20miigwech%20and%20gichi-miigwech%20and%20explain%20the%20difference%7Cname%20asemaa%20and%20say%20that%20someone%20offers%20tobacco%7Cexplain%20a%20teaching%20that%20applies%20to%20sharing%20food&ais=AIS%20130%20%C2%B7%20Outcomes%203%2C%205){ .md-button }

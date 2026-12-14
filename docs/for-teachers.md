@@ -21,3 +21,9 @@ If you're a teacher and you want your students to have a self-study companion be
 ## A Note on Provenance
 
 Everything on this site outside of the Osseo-attributed pages was originally AI-generated and has not yet been reviewed by a fluent Ojibwe speaker or a partner organization — see the warning on the [Resources](resources.md) page. The Osseo-attributed content (this page, the Supplementary Domain Vocabulary page, and the Self-Assessment Tool) is the one part of this site written by credentialed speakers and a linguist, and should be weighted accordingly if the two ever conflict.
+
+## The Indigenous Cuisine Strand and Exit Tickets
+
+This site now includes a 27-lesson [Indigenous Cuisine strand](cuisine/index.md) tied to AIS 130 — Indigenous Cuisine and Culture. Its [Teacher Guide](cuisine/teacher-guide.md) gives a schedule and a lesson routine. Every chapter and lesson ends with an [exit ticket](sims/exit-ticket/index.md) that includes language objectives (*I can / Almost / Not yet*); see [Exit Ticket Objectives](cuisine/exit-tickets.md) for the full list. Use the "Not yet" ratings to plan your next warm-up, and forward accuracy flags from heritage speakers to your cultural liaison.
+
+The [Pacing Guide](pacing-guide.md) and the [Start Here](start-here.md) page describe how a learner moves through the chapters, and the [FAQ](faq.md) answers common questions.

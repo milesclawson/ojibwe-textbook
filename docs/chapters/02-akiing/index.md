@@ -242,3 +242,30 @@ By the end of Chapter 2, I can:
 
 *Previous: [Chapter 1 — Aaniin](../01-aaniin/index.md) | Next: [Chapter 3 — Bimaadizi](../03-bimaadizi/index.md)*  
 *Quiz: [Chapter 2 Quiz](quiz.md)*
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 1 — Naming Our Foods](../../cuisine/lessons/01-naming-our-foods.md)
+    - [Lesson 3 — Where Our Food Comes From](../../cuisine/lessons/03-where-our-food-comes-from.md)
+    - [Lesson 4 — Berries and Fruit](../../cuisine/lessons/04-berries-and-fruit.md)
+    - [Lesson 8 — Mandaamin and the Three Sisters](../../cuisine/lessons/08-mandaamin-and-the-three-sisters.md)
+    - [Lesson 10 — Deer, Moose and Meat](../../cuisine/lessons/10-deer-moose-and-meat.md)
+    - [Lesson 11 — Fish and Fishing](../../cuisine/lessons/11-fish-and-fishing.md)
+
+**Language objectives for this chapter:**
+
+- I can count foods or dishes (1–10).
+- I can tell whether a food is animate or inanimate (manoomin, bakwezhigan).
+- I can describe a food's color.
+
+## Exit Ticket
+
+Rate your confidence and the language objectives above, then flag anything that seems incorrect. Your answers help the teacher decide what to reteach and help community reviewers find errors.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=02-akiing&lang=Ojibwe&obj=count%20foods%20or%20dishes%20%281%E2%80%9310%29%7Ctell%20whether%20a%20food%20is%20animate%20or%20inanimate%20%28manoomin%2C%20bakwezhigan%29%7Cdescribe%20a%20food%27s%20color&ais=AIS%20130%20%C2%B7%20Outcome%207&title=Akiing&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=count%20foods%20or%20dishes%20%281%E2%80%9310%29%7Ctell%20whether%20a%20food%20is%20animate%20or%20inanimate%20%28manoomin%2C%20bakwezhigan%29%7Cdescribe%20a%20food%27s%20color&ais=AIS%20130%20%C2%B7%20Outcome%207" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=02-akiing&lang=Ojibwe&obj=count%20foods%20or%20dishes%20%281%E2%80%9310%29%7Ctell%20whether%20a%20food%20is%20animate%20or%20inanimate%20%28manoomin%2C%20bakwezhigan%29%7Cdescribe%20a%20food%27s%20color&ais=AIS%20130%20%C2%B7%20Outcome%207&title=Akiing&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=count%20foods%20or%20dishes%20%281%E2%80%9310%29%7Ctell%20whether%20a%20food%20is%20animate%20or%20inanimate%20%28manoomin%2C%20bakwezhigan%29%7Cdescribe%20a%20food%27s%20color&ais=AIS%20130%20%C2%B7%20Outcome%207){ .md-button }

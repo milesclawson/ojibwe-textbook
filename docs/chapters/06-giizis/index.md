@@ -179,3 +179,31 @@ By the end of Chapter 6, I can:
 
 *Previous: [Chapter 5](../05-anishinaabe-bimaadiziwin/index.md) | Next: [Chapter 7 — Mino-bimaatisiiwin](../07-mino-bimaatisiiwin/index.md)*  
 *Quiz: [Chapter 6 Quiz](quiz.md)*
+
+
+## Cuisine Connection
+
+This chapter's language also supports **AIS 130 — Indigenous Cuisine and Culture**. The exit ticket below includes language objectives tied to it.
+
+!!! tip "Cuisine lessons that build on this chapter"
+    - [Lesson 3 — Where Our Food Comes From](../../cuisine/lessons/03-where-our-food-comes-from.md)
+    - [Lesson 7 — Manoomin: Wild Rice](../../cuisine/lessons/07-manoomin-wild-rice.md)
+    - [Lesson 9 — Planting and Tending](../../cuisine/lessons/09-planting-and-tending.md)
+    - [Lesson 11 — Fish and Fishing](../../cuisine/lessons/11-fish-and-fishing.md)
+    - [Lesson 13 — Moons and Seasons of Food](../../cuisine/lessons/13-moons-and-seasons-of-food.md)
+    - [Lesson 14 — Maple Sugar](../../cuisine/lessons/14-maple-sugar.md)
+    - [Lesson 15 — Preserving and Storing Food](../../cuisine/lessons/15-preserving-and-storing-food.md)
+
+**Language objectives for this chapter:**
+
+- I can name a season and a food of that season.
+- I can name a moon tied to a food (manoominike-giizis).
+- I can say what happens in a season.
+
+## Exit Ticket
+
+Rate your confidence and the language objectives above, then flag anything that seems incorrect. Your answers help the teacher decide what to reteach and help community reviewers find errors.
+
+<iframe src="../../sims/exit-ticket/main.html?chapter=06-giizis&lang=Ojibwe&obj=name%20a%20season%20and%20a%20food%20of%20that%20season%7Cname%20a%20moon%20tied%20to%20a%20food%20%28manoominike-giizis%29%7Csay%20what%20happens%20in%20a%20season&ais=AIS%20130%20%C2%B7%20Outcomes%205%2C%207&title=Giizis&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=name%20a%20season%20and%20a%20food%20of%20that%20season%7Cname%20a%20moon%20tied%20to%20a%20food%20%28manoominike-giizis%29%7Csay%20what%20happens%20in%20a%20season&ais=AIS%20130%20%C2%B7%20Outcomes%205%2C%207" width="100%" height="520px" scrolling="no" style="border:none;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.12);"></iframe>
+
+[Open fullscreen](../../sims/exit-ticket/main.html?chapter=06-giizis&lang=Ojibwe&obj=name%20a%20season%20and%20a%20food%20of%20that%20season%7Cname%20a%20moon%20tied%20to%20a%20food%20%28manoominike-giizis%29%7Csay%20what%20happens%20in%20a%20season&ais=AIS%20130%20%C2%B7%20Outcomes%205%2C%207&title=Giizis&email=miles.c.lawson%40gmail.com&lang=Ojibwe&obj=name%20a%20season%20and%20a%20food%20of%20that%20season%7Cname%20a%20moon%20tied%20to%20a%20food%20%28manoominike-giizis%29%7Csay%20what%20happens%20in%20a%20season&ais=AIS%20130%20%C2%B7%20Outcomes%205%2C%207){ .md-button }
