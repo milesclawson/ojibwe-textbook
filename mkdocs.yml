@@ -63,6 +63,7 @@ nav:
   - Course Description: course-description.md
   - Pronunciation Guide: pronunciation.md
   - Pacing Guide: pacing-guide.md
+  - Morphology Matrix: morphology-matrix.md
   - Chapters:
     - Overview: chapters/index.md
     - "Chapter 1 — Aaniin (Greetings & Identity)":
@@ -145,6 +146,7 @@ nav:
     - Dodem Defense: games/dodem-defense.md
     - Verb Builder: games/verb-builder.md
   - MicroSims:
+    - Chapter 1 Practice Hub: sims/ch1-practice/index.md
     - Exit Ticket: sims/exit-ticket/index.md
     - Greeting Selector: sims/greeting-selector/index.md
     - Dodem Network: sims/dodem-network/index.md

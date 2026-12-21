@@ -187,6 +187,10 @@ Ojibwe pronouns are closely tied to the verb system. Independent pronouns are us
 
 ## Practice Exercises
 
+!!! tip "More practice"
+    Use the [Chapter 1 Practice Hub](../../sims/ch1-practice/index.md) to read, hear, say, write, match and use these words, and see how Ojibwe words are built in the [Morphology Matrix](../../morphology-matrix.md).
+
+
 !!! example "Exercise 1 — Matching Greetings"
     Match each Ojibwe word or phrase to its English meaning:
 
