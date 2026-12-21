@@ -33,7 +33,7 @@ AN = Animate Noun | IN = Inanimate Noun | VAI = Verb Animate Intransitive | VII 
 | anishinaabemowin | the Ojibwe language | IN | 1 |
 | anokii | to work | VAI | 3 |
 | asab | net | IN | 8 |
-| asin | stone / rock | IN | 2 |
+| asin | stone / rock | AN | 2 |
 
 ## B
 
@@ -41,7 +41,7 @@ AN = Animate Noun | IN = Inanimate Noun | VAI = Verb Animate Intransitive | VII 
 |--------|---------|------|-----|
 | baanimaa | see you later / goodbye | phrase | 1 |
 | baawaadan | to dream | VAI | 7 |
-| bakwezhigan | bread | IN | 2 |
+| bakwezhigan | bread | AN | 2 |
 | bezhig | one (1) | number | 2 |
 | bi-izhaa | to come here | VAI | 3 |
 | biboon | winter | season | 6 |
@@ -134,7 +134,7 @@ AN = Animate Noun | IN = Inanimate Noun | VAI = Verb Animate Intransitive | VII 
 | mang | loon | AN | 1 |
 | manidoo-giizis | spirit moon (December) | AN | 6 |
 | manidoo-giizisoons | little spirit moon (January) | AN | 6 |
-| manoomin | wild rice | AN | 2 |
+| manoomin | wild rice | IN | 2 |
 | manoominikejig | those who harvest wild rice | AN (pl.) | 2 |
 | manoominike | to harvest wild rice | VAI | 8 |
 | manoominike-giizis | wild rice moon | AN | 6 |
@@ -157,7 +157,7 @@ AN = Animate Noun | IN = Inanimate Noun | VAI = Verb Animate Intransitive | VII 
 | minobimaadiziwin | holistic wellness / the good life | IN | 4 |
 | mino-bimaatisiiwin | the good life / living well | IN | 3 |
 | miskomin | raspberry | AN | 8 |
-| miskozii / miskozan | it is red (AN/IN) | VAI/VII | 2 |
+| miskozii / miskwaa | it is red (AN/IN) | VAI/VII | 2 |
 | mitig | tree | AN | 8 |
 | mitigomizh | oak tree | AN | 8 |
 

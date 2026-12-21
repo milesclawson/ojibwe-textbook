@@ -63,10 +63,10 @@ Ojibwe VAI verbs conjugate by adding person prefixes and suffixes. Using the ver
 | I sleep | **ninibaa** | I sleep |
 | You sleep | **ginibaa** | You sleep |
 | He/she/they sleep | **nibaa** | He/she sleeps |
-| We sleep (excl.) | **ninibaaimin** | We sleep (not you) |
-| We sleep (incl.) | **ginibaaimin** | We all sleep |
-| You all sleep | **ginibaaim** | You all sleep |
-| They sleep | **nibaaiwag** | They sleep |
+| We sleep (excl.) | **ninibaamin** | We sleep (not you) |
+| We sleep (incl.) | **ginibaamin** | We all sleep |
+| You all sleep | **ginibaam** | You all sleep |
+| They sleep | **nibaawag** | They sleep |
 
 !!! note "Grammar: Person Prefixes"
     | Prefix | Person |

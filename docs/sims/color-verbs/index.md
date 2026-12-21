@@ -13,7 +13,7 @@ bloom_level: Understand
 
 ## About This Sim
 
-Click a colored shape to see the verb form and an example sentence. Colors are verbs, and the animate form is shown. Inanimate nouns use a different ending (for example *miskozan*).
+Click a colored shape to see the verb form and an example sentence. Colors are verbs, and the animate form is shown. Inanimate nouns use a different ending (for example *miskwaa* for red).
 
 !!! warning "Language status"
     The Ojibwe in this sim is an AI-assisted draft and has not yet been reviewed by Ojibwe speakers. Check forms against the [Ojibwe People's Dictionary](https://ojibwe.lib.umn.edu).

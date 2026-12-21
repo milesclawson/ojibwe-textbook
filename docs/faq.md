@@ -18,7 +18,7 @@ The **Double Vowel Orthography** (Fiero system). Long vowels are written with tw
 Ojibwe is spoken over a large area, and each region has its own forms. This course notes where it can, but it cannot cover every dialect. Ask your local speakers which form they use.
 
 ### What does "animate" and "inanimate" mean?
-Every noun is either **animate** or **inanimate**. The category affects plurals, verb endings and pronouns. It does not always match English ideas of "living." For example, *manoomin* (wild rice) is animate in this course. See [Chapter 2](chapters/02-akiing/index.md).
+Every noun is either **animate** or **inanimate**. The category affects plurals, verb endings and pronouns. It does not always match English ideas of "living." For example, *asin* (stone) and *bakwezhigan* (bread) are animate, while *manoomin* (wild rice) is inanimate. Check each noun in the dictionary. See [Chapter 2](chapters/02-akiing/index.md).
 
 ### What are VAI, VII, VTI and VTA?
 They are the four main verb types: **VAI** (animate subject, no object), **VII** (inanimate subject), **VTI** (animate subject, inanimate object), and **VTA** (animate subject, animate object). Chapter 3 introduces VAI verbs.
