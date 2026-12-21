@@ -1,0 +1,152 @@
+ConceptID,ConceptLabel,Dependencies,TaxonomyID
+1,Ojibwe Language Overview,,FOUND
+2,Double Vowel Orthography,1,FOUND
+3,Long and Short Vowels,2,FOUND
+4,Glottal Stop,2,FOUND
+5,Ojibwe Dialects,1,FOUND
+6,Language Revitalization,1,REV
+7,Learner Responsibilities,1,CULT
+8,Public and Restricted Knowledge,7,CULT
+9,Using the Ojibwe People's Dictionary,2,FOUND
+10,The Ojibwe Greeting Aaniin And Its Relational Meaning,3|4,GREET
+11,The Alternative Greeting Boozhoo,10,GREET
+12,Names And Introductions,10,GREET
+13,Responses,10|12,GREET
+14,Thank You,10,GREET
+15,Farewell,10,GREET
+16,Yes / No,10|15,GREET
+17,Dodem Vocabulary — The 7 Original Clans,10,GREET
+18,Personal Pronouns,10,GREET
+19,The Verb Anishinaabe As Identity Statement,10|18,GREET
+20,Where Are You From? Aandi Wenjibaayan?,10,GREET
+21,Numbers 1–5,10,GREET
+22,Numbers 1–10,1|16,NUM
+23,Numbers 11–20 And Tens To 100,22,NUM
+24,"The Word For 1,000",22,NUM
+25,Color Terms And Their Animate/inanimate Verb Forms,22|24,NUM
+26,The Animate/inanimate Distinction — What It Is And What It A,22,NUM
+27,Animate Plurals,22,NUM
+28,Inanimate Plurals,22|27,NUM
+29,Demonstratives,22,NUM
+30,Quantity Expressions,22,NUM
+31,Colors As Verbs,22|30,NUM
+32,Wild Rice Vocabulary,22,NUM
+33,Basic Adjective-noun Agreement,22,NUM
+34,Counting Things,22|33,NUM
+35,"The Verb ""to Be [color]""",22,NUM
+36,What Is A VAI Verb? Verb Animate Intransitive Explained,1|29,GRAM
+37,"First, Second, And Third Person VAI Conjugation",36,GRAM
+38,Daily Activity Verbs,36,GRAM
+39,Morning And Evening Expressions,36|38,GRAM
+40,Telling Time With The Sun,36,GRAM
+41,Food Vocabulary,36,GRAM
+42,Home Vocabulary,36|41,GRAM
+43,Travel Verbs,36,GRAM
+44,The Prefix Bi- Vs. O,36,GRAM
+45,Questions,36|44,GRAM
+46,Negation,36,GRAM
+47,Future Tense Preview,36,GRAM
+48,Body Part Vocabulary,1|42,VOCAB
+49,Health Vocabulary,48,VOCAB
+50,Pain Expressions,48,VOCAB
+51,Kinship Terms,48|50,VOCAB
+52,Possession With Body Parts,48,VOCAB
+53,The Verb Mino-ayaa And Its Conjugations,48,VOCAB
+54,Questions About Health,48|53,VOCAB
+55,The Concept Of Minobimaadiziwin,48,VOCAB
+56,Plant Medicine Vocabulary,48,VOCAB
+57,The Midewiwin And Its Role In Ojibwe Society,48|56,VOCAB
+58,Simple Medical/health Dialogue,48,VOCAB
+59,Boarding School History And Language Loss,48,VOCAB
+60,The Seven Grandfather Teachings In Ojibwe And English,1|54,CULT
+61,Abstract Noun Vocabulary,60,CULT
+62,VAI Verbs Derived From Virtue Concepts,60,CULT
+63,"How To Say ""I Have/practice "" In Ojibwe",60|62,CULT
+64,Community And Social Responsibility Vocabulary,60,CULT
+65,Proverbs And Traditional Sayings,60,CULT
+66,The Concept Of Debwewin,60|65,CULT
+67,Application Of Teachings To Language Learning,60,CULT
+68,Contemporary Uses Of The Teachings In Tribal Governance,60,CULT
+69,Contrastive Values — What Happens When A Teaching Is Abused,60|68,CULT
+70,Extended Sentence Construction,60,CULT
+71,First Person Plural Inclusive,60,CULT
+72,The Four Seasons In Ojibwe,1|66,VOCAB
+73,The Thirteen Moon Names,72,VOCAB
+74,Weather Vocabulary And Weather Verbs,72,VOCAB
+75,Celestial Vocabulary,72|74,VOCAB
+76,The Giizis System For Tracking Time,72,VOCAB
+77,Days Of The Week,72,VOCAB
+78,Nature Vocabulary,72|77,VOCAB
+79,The Four Sacred Elements In Anishinaabe Tradition,72,VOCAB
+80,Directional Vocabulary,72,VOCAB
+81,Season-related VAI Verbs,72|80,VOCAB
+82,VII Verbs,72,VOCAB
+83,Environmental Vocabulary For Contemporary Issues,72,VOCAB
+84,Storytelling Vocabulary,1|78,CULT
+85,The Trickster Figure,84,CULT
+86,Story Structure Phrases,84,CULT
+87,Ceremony Vocabulary,84|86,CULT
+88,Healing Vocabulary,84,CULT
+89,Community Gathering,84,CULT
+90,Songs As Language,84|89,CULT
+91,The Concept Of Bimaadizi In Extended Context,84,CULT
+92,Narrative Tense,84,CULT
+93,Evidentials And Hearsay Markers,84|92,CULT
+94,Dreams And Visions,84,CULT
+95,Contemporary Healing,84,CULT
+96,Land Vocabulary,1|90,HIST
+97,Map Vocabulary,96,HIST
+98,Treaty Vocabulary,96,HIST
+99,Sovereignty Vocabulary,96|98,HIST
+100,Rights Vocabulary,96,HIST
+101,The Verb Bi-waabandan,96,HIST
+102,First Person Plural Possessives,96|101,HIST
+103,Place Names,96,HIST
+104,Seasonal Gathering Vocabulary,96,HIST
+105,Review Of All Four Verb Classes,96|104,HIST
+106,Year-end Review Vocabulary,96,HIST
+107,The Concept Anishinaabe Chi-mookomaan-akiing,96,HIST
+108,Land Acknowledgment As Language Practice,96|107,HIST
+109,Future Tense And Hopes,96,HIST
+110,AIS 130 Outcome 1,10,CUIS
+111,AIS 130 Outcome 2,10,CUIS
+112,AIS 130 Outcome 3,10,CUIS
+113,AIS 130 Outcome 4,10,CUIS
+114,AIS 130 Outcome 5,10,CUIS
+115,AIS 130 Outcome 6,10,CUIS
+116,AIS 130 Outcome 7,10,CUIS
+117,AIS 130 Outcome 8,10,CUIS
+118,AIS 130 Outcome 9,10,CUIS
+119,AIS 130 Outcome 10,10,CUIS
+120,Cuisine Lesson 1 Naming Our Foods,10|22|116,CUIS
+121,Cuisine Lesson 2 Eating and Not Eating,36|113,CUIS
+122,Cuisine Lesson 3 Where Our Food Comes From,22|72|116,CUIS
+123,Cuisine Lesson 4 Berries and Fruit,22|115,CUIS
+124,"Cuisine Lesson 5 Plants, Medicine and Offerings",48|60|114,CUIS
+125,Cuisine Lesson 6 Taking Only What We Need,36|60|114,CUIS
+126,Cuisine Lesson 7 Manoomin: Wild Rice,72|112,CUIS
+127,Cuisine Lesson 8 Mandaamin and the Three Sisters,22|115,CUIS
+128,Cuisine Lesson 9 Planting and Tending,36|72|115,CUIS
+129,"Cuisine Lesson 10 Deer, Moose and Meat",22|36|115,CUIS
+130,Cuisine Lesson 11 Fish and Fishing,22|72|115,CUIS
+131,Cuisine Lesson 12 Using the Whole Animal,60|114,CUIS
+132,Cuisine Lesson 13 Moons and Seasons of Food,72|116,CUIS
+133,Cuisine Lesson 14 Maple Sugar,72|114,CUIS
+134,Cuisine Lesson 15 Preserving and Storing Food,36|72|114,CUIS
+135,Cuisine Lesson 16 In the Kitchen,36|113,CUIS
+136,Cuisine Lesson 17 Following a Recipe,36|113,CUIS
+137,Cuisine Lesson 18 Cooking Day,36|48|113,CUIS
+138,Cuisine Lesson 19 Feasting and Hospitality,10|60|112,CUIS
+139,Cuisine Lesson 20 Food and Ceremony,60|112,CUIS
+140,Cuisine Lesson 21 Food Stories,84|112,CUIS
+141,Cuisine Lesson 22 Treaties and Food Rights,96|110,CUIS
+142,Cuisine Lesson 23 Rations and Removal,96|117,CUIS
+143,Cuisine Lesson 24 Food at Boarding Schools,96|117,CUIS
+144,Cuisine Lesson 25 Food Sovereignty,96|111,CUIS
+145,Cuisine Lesson 26 Seeds and Seed Keepers,96|118,CUIS
+146,Cuisine Lesson 27 Our Food Story: Presenting,10|96|119,CUIS
+147,Mid-Year Exam,48,LANG
+148,End-of-Year Exam,96|147,LANG
+149,ACTFL Proficiency Scale,147,LANG
+150,Self-Assessment Tool,147,LANG
+151,Exit Ticket Language Objectives,10,LANG
