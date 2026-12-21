@@ -41,21 +41,21 @@ Select a VAI verb and a grammatical person, then choose the correct conjugated O
 (function(){
 const VERBS=[
   {oj:'nibaa',en:'to sleep',
-   forms:{sg1:'ninibaa',sg2:'ginibaa',sg3:'nibaa',pl1e:'ninibaaimin',pl1i:'ginibaaimin',pl2:'ginibaaim',pl3:'nibaaiwag'}},
+   forms:{sg1:'ninibaa',sg2:'ginibaa',sg3:'nibaa',pl1e:'ninibaamin',pl1i:'ginibaamin',pl2:'ginibaam',pl3:'nibaawag'}},
   {oj:'wiisini',en:'to eat',
-   forms:{sg1:'niwiisini',sg2:'giwiisini',sg3:'wiisini',pl1e:'niwiisiniimin',pl1i:'giwiisiniimin',pl2:'giwiisiniim',pl3:'wiisiniiwag'}},
+   forms:{sg1:'niwiisini',sg2:'giwiisini',sg3:'wiisini',pl1e:'niwiisinimin',pl1i:'giwiisinimin',pl2:'giwiisinim',pl3:'wiisiniwag'}},
   {oj:'bimose',en:'to walk',
    forms:{sg1:'nibimose',sg2:'gibimose',sg3:'bimose',pl1e:'nibimosemin',pl1i:'gibimosemin',pl2:'gibimosem',pl3:'bimosewag'}},
   {oj:'anokii',en:'to work',
-   forms:{sg1:'ninanokii',sg2:'ginanokii',sg3:'anokii',pl1e:'ninanokiiimin',pl1i:'ginanokiiimin',pl2:'ginanokiiim',pl3:'anokiiwag'}},
+   forms:{sg1:'ninanokii',sg2:'ginanokii',sg3:'anokii',pl1e:'ninanokiimin',pl1i:'ginanokiimin',pl2:'ginanokiim',pl3:'anokiiwag'}},
   {oj:'giigido',en:'to speak',
-   forms:{sg1:'nigiigido',sg2:'gigiigido',sg3:'giigido',pl1e:'nigiigidowin',pl1i:'gigiigidowin',pl2:'gigiigidow',pl3:'giigidowag'}},
+   forms:{sg1:'nigiigido',sg2:'gigiigido',sg3:'giigido',pl1e:'nigiigidomin',pl1i:'gigiigidomin',pl2:'gigiigidom',pl3:'giigidowag'}},
   {oj:'mino-ayaa',en:'to be well',
    forms:{sg1:'nimino-ayaa',sg2:'gimino-ayaa',sg3:'mino-ayaa',pl1e:'nimino-ayaamin',pl1i:'gimino-ayaamin',pl2:'gimino-ayaam',pl3:'mino-ayaawag'}},
   {oj:'aakozi',en:'to be sick',
-   forms:{sg1:'niaakozi',sg2:'giaakozi',sg3:'aakozi',pl1e:'niaakozimin',pl1i:'giaakozimin',pl2:'giaakozim',pl3:'aakoziiwag'}},
+   forms:{sg1:'niaakozi',sg2:'giaakozi',sg3:'aakozi',pl1e:'niaakozimin',pl1i:'giaakozimin',pl2:'giaakozim',pl3:'aakoziwag'}},
   {oj:'maajiaa',en:'to leave/depart',
-   forms:{sg1:'nimaajiaa',sg2:'gimaajiaa',sg3:'maajiaa',pl1e:'nimaajiaamin',pl1i:'gimaajiaamin',pl2:'gimaajiaami',pl3:'maajiaawag'}},
+   forms:{sg1:'nimaajiaa',sg2:'gimaajiaa',sg3:'maajiaa',pl1e:'nimaajiaamin',pl1i:'gimaajiaamin',pl2:'gimaajiaam',pl3:'maajiaawag'}},
 ];
 const PERSONS=[
   {key:'sg1',label:'I (1st singular)'},

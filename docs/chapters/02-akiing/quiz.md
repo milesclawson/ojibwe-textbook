@@ -22,13 +22,13 @@
     Animate plurals use *-wag* or *-ag*. Inanimate plurals use *-an*.
 
 ??? question "3. Wild rice (manoomin) is grammatically _____ in Ojibwe."
-    **A) Animate**  
-    B) Inanimate  
+    A) Animate  
+    **B) Inanimate**  
     C) Neither — plants have no animacy  
     D) It depends on context
 
-    **Answer: A — Animate**  
-    *Manoomin* is animate because it is considered a relative and a gift with spirit in Anishinaabe worldview.
+    **Answer: B — Inanimate**  
+    The Ojibwe People's Dictionary lists *manoomin* as an inanimate noun. Wild rice is still taught as a relative and a gift. Grammar and teaching are different things.
 
 ??? question "4. Which demonstrative means 'this' for an INANIMATE noun?"
     A) wa'aw  
@@ -60,12 +60,12 @@
 
 ??? question "7. What does the word *manoomin* tell us about how the Ojibwe relate to wild rice?"
     A) It is a food crop with no special status  
-    B) It is sacred but still considered inanimate  
-    **C) It is considered a living relative deserving protection**  
+    **B) It is a relative and a gift, even though the noun is grammatically inanimate**  
+    C) The word is animate, so it is a person  
     D) It is only important economically
 
-    **Answer: C — a living relative deserving protection**  
-    The animate status of *manoomin* reflects its standing as a relative, not merely a resource.
+    **Answer: B**  
+    *Manoomin* is an inanimate noun in the dictionary, and it is also taught as a relative deserving protection. The teaching does not depend on the grammatical category.
 
 ??? question "8. Which of the following nouns is typically INANIMATE in Ojibwe?"
     A) makwa (bear)  
@@ -126,12 +126,12 @@
 **15.** In your own words, explain the animate/inanimate distinction in Ojibwe. Give TWO examples of nouns that might surprise an English speaker (one animate, one inanimate), and explain what this distinction tells us about Anishinaabe worldview. (4–6 sentences)
 
 ??? answer "Answer to Question 15"
-    Strong answers will: (1) explain that animate/inanimate is a grammatical category; (2) note it does not map perfectly onto English "living/non-living"; (3) give a surprising animate noun (manoomin, asin if ceremonial, opwaagan/pipe, etc.) and a surprising inanimate noun (many body parts, rocks in general, etc.); (4) connect to worldview — animacy marks things with spirit, agency, or relational significance in Anishinaabe understanding.
+    Strong answers will: (1) explain that animate/inanimate is a grammatical category; (2) note it does not map perfectly onto English "living/non-living"; (3) give a surprising animate noun (asin 'stone', bakwezhigan 'bread', opwaagan/pipe, etc.) and a surprising inanimate noun (many body parts, rocks in general, etc.); (4) connect to worldview — animacy marks things with spirit, agency, or relational significance in Anishinaabe understanding.
 
 **16.** Explain the AIS 112 significance of wild rice (*manoomin*) to Ojibwe people today. How does the Ojibwe language reflect the status of wild rice, and what are the legal/treaty dimensions of protecting it? (4–6 sentences)
 
 ??? answer "Answer to Question 16"
-    Strong answers will include: *manoomin* is animate (a living relative); treaty rights from 1837/1842/1854 protect Ojibwe harvesting rights; these rights were reaffirmed in *Lac Courte Oreilles v. Voigt* (1983); pipeline and pollution threats frame opposition as family protection, not just environmentalism; language encodes the relational status of wild rice.
+    Strong answers will include: *manoomin* is taught as a relative and a gift, even though the noun is grammatically inanimate; treaty rights from 1837/1842/1854 protect Ojibwe harvesting rights; these rights were reaffirmed in *Lac Courte Oreilles v. Voigt* (1983); pipeline and pollution threats frame opposition as family protection, not just environmentalism; the community's teachings, not only the grammar, carry the relational status of wild rice.
 
 ---
 

@@ -161,7 +161,7 @@
 
 28. *Naawakwe, nimaajiaa gikino'amaadiiwigamigong.*
 
-29. *Wa'aw makwa miskozii. O'ow asin miskozan.*
+29. *Wa'aw makwa miskozii. O'ow mazina'igan miskwaa.*
 
 30. *Nimino-ayaa. Miigwech gaa-pi-izhaayan.*
 

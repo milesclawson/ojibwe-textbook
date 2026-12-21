@@ -10,7 +10,7 @@ A reference that grows with the course. It shows how Ojibwe words are built from
 | Mark | Meaning |
 |---|---|
 | **Taught** | The form appears in the chapter named. |
-| **Check** | The course form differs from, or has not been confirmed against, the dictionary. See [Forms to verify](#forms-to-verify). |
+| **Check** | The course form differs from, or has not been confirmed against, the dictionary. See [Forms corrected and still to verify](#forms-to-verify). |
 | **Preview** | A common pattern not yet taught in this course. It is listed so the matrix has room to grow. Confirm it with a speaker or the dictionary before teaching it. |
 
 ---
@@ -49,7 +49,7 @@ Every Ojibwe word belongs to a class. The class tells you how it takes endings. 
 | **VTA** | Verb, transitive animate | An animate subject acts on an animate object | not yet taught | Preview |
 
 !!! warning "Animacy is learned word by word"
-    There is no sure rule for guessing animacy. Learn it with the word, and look it up in the dictionary: it lists **na** or **ni** for every noun. The course says that wild rice (*manoomin*) is animate. The dictionary currently lists *manoomin* as **ni**. See [Forms to verify](#forms-to-verify).
+    There is no sure rule for guessing animacy. Learn it with the word, and look it up in the dictionary: it lists **na** or **ni** for every noun. For example, *manoomin* (wild rice) is inanimate, while *asin* (stone) and *bakwezhigan* (bread) are animate. See [Forms corrected and still to verify](#forms-to-verify).
 
 ---
 
@@ -73,15 +73,15 @@ One row per person. Pronouns are mostly for emphasis. On verbs and possessed nou
 
 ### The present-tense pattern for *nibaa* (sleep)
 
-| Person | As written in Chapter 3 | Check |
+| Person | As now written in Chapter 3 | Check |
 |---|---|---|
 | I | ninibaa | The dictionary lists **ninibaa**. |
 | You | ginibaa | Expected pattern. |
 | He / she | nibaa | The dictionary lists **nibaa**. |
-| We (exclusive) | ninibaaimin | **Check.** The dictionary shows *-min* added straight to the stem, as in *ani-nibaamin* ("we go to sleep"). Expected form: *ninibaamin*. |
-| We (inclusive) | ginibaaimin | **Check.** Expected form: *ginibaamin*. |
-| You all | ginibaaim | **Check.** Expected form: *ginibaam*. |
-| They | nibaaiwag | **Check.** Expected form: *nibaawag*. |
+| We (exclusive) | ninibaamin | *-min* is added straight to the stem, as in the dictionary example *ani-nibaamin* ("we go to sleep"). |
+| We (inclusive) | ginibaamin | Same pattern. Not confirmed in the dictionary. |
+| You all | ginibaam | Same pattern. Not confirmed in the dictionary. |
+| They | nibaawag | Same pattern. Not confirmed in the dictionary. |
 
 ---
 
@@ -105,7 +105,7 @@ One row per person. Pronouns are mostly for emphasis. On verbs and possessed nou
 
 | Pattern | Rule | Example | Chapter |
 |---|---|---|---|
-| Animate plural | **-wag** or **-ag** | makwa → *makwag* (bears) | 2 |
+| Animate plural | **-wag** or **-ag** | makwa → *makwag* (bears), asin → *asiniig* (stones) | 2 |
 | Animate plural after **-e** | **-g** | ikwe → *ikweg* (women) | 2 |
 | Inanimate plural | **-an** | *mazina'igan* → *mazina'iganan* (books) | 2 |
 | Demonstratives | animate *wa'aw / a'aw*, inanimate *o'ow / i'iw* | *wa'aw makwa* (this bear) | 2 |
@@ -125,7 +125,7 @@ Colors describe a state, so they behave like verbs and change with animacy.
 
 | Meaning | Animate subject (VAI) | Inanimate subject | Chapter | Check |
 |---|---|---|---|---|
-| red | **miskozii** | miskozan | 2 | **Check.** The dictionary lists **miskozi** (vai) and **miskwaa** (vii) for "red". |
+| red | **miskozii** | **miskwaa** | 2 | **Check.** The dictionary headword for the animate form is **miskozi** (vai); *miskwaa* (vii) is the inanimate form. |
 | black | **makadewaa** | makadewan | 2 | |
 | blue / green | **ozhaawashkwaa** | ozhaawashkwan | 2 | |
 
@@ -163,19 +163,32 @@ Every piece the chapters break out in their *Morpheme Analysis* boxes. Add a row
 
 ---
 
-## Forms to verify
+## Forms corrected and still to verify
 
-These items in the course differ from the Ojibwe People's Dictionary entries I checked on 2026-12-21, or could not be confirmed. They are listed here so a speaker or teacher can settle them. **I have not changed the chapters.**
+On 2026-12-21 I checked these forms against the Ojibwe People's Dictionary and corrected the chapters, quizzes, glossary, games and the Chapter 2 story. A speaker should still review all of it.
 
-| Where | What the course says | What the dictionary shows | Suggested action |
+**Corrected**
+
+| What | Was | Now (dictionary) |
+|---|---|---|
+| *manoomin* (wild rice) | animate | **inanimate (ni).** The teaching that wild rice is a relative is kept, and the chapter now explains that grammar and teaching are different things. |
+| *asin* (stone) | inanimate, plural *asinan* | **animate (na)**, plural *asiniig* |
+| *bakwezhigan* (bread) | inanimate | **animate (na)**, plural *bakwezhiganag* |
+| *mandaamin* (corn) | listed as an inanimate food | **animate (na)**, plural *mandaaminag* |
+| red, inanimate | *miskozan* | ***miskwaa*** (vii) |
+| *nibaa* "we, you all, they" | *ninibaaimin, ginibaaimin, ginibaaim, nibaaiwag* | *ninibaamin, ginibaamin, ginibaam, nibaawag*. The Verb Builder game uses the same pattern for every verb. |
+| eagle plural | *migiziiwag* | *migiziwag* |
+
+**Still to verify**
+
+| Where | What the course says | What I found | Suggested action |
 |---|---|---|---|
-| Ch. 2 and the cuisine lessons | *manoomin* (wild rice) is **animate** | *manoomin* is listed as **ni** (inanimate) | Ask a speaker. If the dictionary is right, the course's central point about wild rice needs rewording. |
-| Ch. 2 | *asin* (stone) is usually **inanimate**, plural *asinan* | *asin* is listed as **na** (animate) | Check the plural with a speaker. |
-| Ch. 2, cuisine lessons, Ch. 2 story | *bakwezhigan* (bread) is **inanimate** | *bakwezhigan* is listed as **na** (animate) | Same. |
-| Ch. 2 | red, inanimate: *miskozan* | *miskwaa* (vii) is "it is red" | Replace with the dictionary form once confirmed. |
-| Ch. 3 | "we", "you all", "they" forms with an extra *i*: *ninibaaimin*, *ginibaaim*, *nibaaiwag* | *-min* attaches directly: *ani-nibaamin* | Re-check the whole paradigm for *nibaa*. |
+| Ch. 6, end-of-year exam, Ch. 6 quiz | *nibi* (water) is animate | The dictionary lists *nibi* as **ni** (inanimate). Fire and wind not checked. | Ask a speaker, then reword in the same way as wild rice. |
+| Ch. 2 and Ch. 6 | *miskozii* for animate red | The dictionary headword is *miskozi* | Check the vowel length. |
+| Ch. 2 | inanimate color forms *makadewan*, *ozhaawashkwan* | Not confirmed | Check each against the dictionary. |
 | Ch. 2 | inanimate "these": *onigow* | Not confirmed | Check the demonstrative table. |
 | Ch. 1, 3, 4 | person prefixes *ind- / nin- / nind- / nid-* given in different places | Not confirmed | Ask a speaker which form is used when, then rewrite the Chapter 3 prefix note. |
+| Ch. 4 | the heart *dei'* is animate | Not confirmed | Check the entry and the spelling of "my heart". |
 
 ---
 
@@ -185,7 +198,7 @@ After each chapter, add what you learned:
 
 1. **New morphemes** go in the [Morpheme index](#7-morpheme-index) with their chapter number.
 2. **New patterns** go in the table that fits (word classes, persons, tense, nouns).
-3. **New doubts** go in [Forms to verify](#forms-to-verify). Say what the course says and what you found.
+3. **New doubts** go in [Forms corrected and still to verify](#forms-to-verify). Say what the course says and what you found.
 4. Use the dictionary links on the vocabulary pages to find each word's class and its other forms.
 
 Related: [Pronunciation Guide](pronunciation.md) · [Pacing Guide](pacing-guide.md) · [Learning Graph](learning-graph/index.md)

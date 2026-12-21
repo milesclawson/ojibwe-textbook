@@ -12,7 +12,7 @@ Chapter 2 dives into the Ojibwe number system, color terms, and the foundational
     **Wampum** (shell beads) served not as currency but as memory devices, treaties, and sacred communication. When Europeans arrived, they misunderstood wampum as "Indian money," a misunderstanding that shaped centuries of bad-faith trade relationships.
 
 !!! info "Wild Rice — Manoomin"
-    Wild rice (*manoomin*) is animate in Ojibwe — it is not merely a food but a relative, a gift, and a being with spirit. The Ojibwe people were led to the Great Lakes by prophecy partly through the direction to "find the food that grows on water." Manoomin remains central to Ojibwe identity, ceremony, and treaty rights today.
+    Wild rice (*manoomin*) is not merely a food but a relative, a gift, and a being with spirit. (In Ojibwe grammar, the dictionary lists *manoomin* as an **inanimate** noun. The grammar category *inanimate* and the teaching that wild rice is a relative are two different things. See the wild rice section below.) The Ojibwe people were led to the Great Lakes by prophecy partly through the direction to "find the food that grows on water." Manoomin remains central to Ojibwe identity, ceremony, and treaty rights today.
 
 ## Concepts Covered
 
@@ -109,16 +109,17 @@ This is one of the most important concepts in Ojibwe grammar and one of the most
 |----------|----------|--------|
 | **People** | man, woman, child, elder | inini, ikwe, abinoojinh, akiwenzii |
 | **Animals** | bear, eagle, deer | makwa, migizi, waawaashkeshi |
-| **Trees & plants** | birch, cedar, wild rice | wiigiwaasiimizh, giizhik, manoomin |
+| **Trees & plants** | birch, cedar | wiigiwaasiimizh, giizhik |
 | **Sun, moon, stars** | sun, moon, star | giizis, dibik-giizis, anang |
 | **Some objects** | pipe, drum, snowshoes | opwaagan, dewe'igan, aagim |
-| **Some foods** | raspberries, strawberries | miskomin, ode'imin |
+| **Some foods** | raspberries, strawberries, bread, corn | miskomin, ode'imin, bakwezhigan, mandaamin |
+| **Stones** | stone, rock | asin |
 
 | Category | Examples | Ojibwe |
 |----------|----------|--------|
 | **Most manufactured objects** | chair, door, book | agoodoojiimaan, ishkwaandem, mazina'igan |
-| **Most rocks, metals** | stone, iron (usually) | asin (usually IN), biiwaabiiko |
-| **Most foods** | bread, corn | bakwezhigan, mandaamin |
+| **Wild rice and water** | wild rice, water | manoomin, nibi |
+| **Metals** | iron (check the dictionary) | biiwaabiko |
 | **Body parts** | (many are inanimate) | |
 
 !!! warning "You Must Memorize Animacy"
@@ -131,7 +132,7 @@ This is one of the most important concepts in Ojibwe grammar and one of the most
 | Animacy | Singular Ending | Plural Suffix | Example |
 |---------|----------------|--------------|---------|
 | Animate | most endings | -wag or -ag | makwa → makwag (bears) |
-| Inanimate | most endings | -an | asin → asinan (stones) |
+| Inanimate | most endings | -an | mazina'igan → mazina'iganan (books) |
 | Animate (ending in -e) | -e | -g | ikwe → ikweg (women) |
 
 ### Demonstratives
@@ -159,7 +160,7 @@ Colors in Ojibwe are verbs, not adjectives. They describe the state of being a c
 
 | Color | Animate form | Inanimate form | English |
 |-------|-------------|----------------|---------|
-| Red | miskozii | miskozan | it is red (AN / IN) |
+| Red | miskozii | miskwaa | it is red (AN / IN) |
 | Blue/Green | ozhaawashkwaa | ozhaawashkwan | it is blue-green |
 | Yellow | ozaawaa | ozaawan | it is yellow |
 | White | waabishkaa | waabishkan | it is white |
@@ -170,7 +171,7 @@ Colors in Ojibwe are verbs, not adjectives. They describe the state of being a c
     In English, colors are adjectives: "the red ball." In Ojibwe, colors are intransitive verbs: "the ball is-red." This means you need to know whether the colored thing is animate or inanimate before you can say the color correctly.
 
     - *Wa'aw makwa miskozii.* — This bear is red. (animate form)
-    - *O'ow asin miskozan.* — This stone is red. (inanimate form)
+    - *O'ow mazina'igan miskwaa.* — This book is red. (inanimate form)
 
 ### Morpheme Analysis: Ozhaawashkwaa
 
@@ -187,18 +188,18 @@ Colors in Ojibwe are verbs, not adjectives. They describe the state of being a c
 
 </details>
 
-### Wild Rice — A Special Case
+### Wild Rice — Grammar and Teaching
 
 | Ojibwe | English | Animacy |
 |--------|---------|---------|
-| manoomin | wild rice | **AN** — animate! |
+| manoomin | wild rice | **IN** — inanimate (the dictionary lists it as *ni*) |
 | manoominike | to harvest wild rice (VAI) | verb |
 | manoominikejig | those who harvest wild rice | |
 
 !!! info "AIS 112 Connection — Manoomin as Relative"
     The Ojibwe people have a treaty-protected right to harvest wild rice on ceded territory throughout Minnesota, Wisconsin, and Michigan. These rights were established in the 1837, 1842, and 1854 treaties and reaffirmed in *Lac Courte Oreilles Band v. Voigt* (1983).
 
-    The animacy of *manoomin* in the Ojibwe language reflects a legal and moral stance: wild rice is not property to be bought and sold, but a relative to be protected. This understanding is why Ojibwe communities have fought pipeline projects and pollution that threaten wild rice lakes — it is not an "environmental" issue as English speakers might frame it, but a family protection issue.
+    In Ojibwe grammar *manoomin* is an inanimate noun, so the grammar does not by itself say that wild rice is a relative. That teaching comes from Anishinaabe history, story and ceremony, and it carries legal and moral weight: wild rice is not property to be bought and sold, but a relative to be protected. This understanding is why Ojibwe communities have fought pipeline projects and pollution that threaten wild rice lakes — it is not an "environmental" issue as English speakers might frame it, but a family protection issue.
 
 ---
 
@@ -212,12 +213,12 @@ Colors in Ojibwe are verbs, not adjectives. They describe the state of being a c
 
     1. makwa (bear)
     2. asin (stone)
-    3. manoomin (wild rice)
+    3. mandaamin (corn)
     4. ishkwaandem (door)
     5. migizi (eagle)
     6. mazina'igan (book)
 
-    *Answers: 1-AN (makwag), 2-IN (asinan), 3-AN (manoominag), 4-IN (ishkwaandeman), 5-AN (migiziiwag), 6-IN (mazina'iganan)*
+    *Answers: 1-AN (makwag), 2-AN (asiniig), 3-AN (mandaaminag), 4-IN (ishkwaandeman), 5-AN (migiziwag), 6-IN (mazina'iganan)*
 
 !!! example "Exercise 3 — Color Sentences"
     Write one sentence for each color, using a noun of your choice. Make sure the color form matches the animacy of your noun.
@@ -235,7 +236,7 @@ By the end of Chapter 2, I can:
 - [ ] Form correct plural forms for at least 5 animate nouns and 5 inanimate nouns
 - [ ] Use the correct demonstrative (*wa'aw/o'ow/a'aw/i'iw*) for animate and inanimate nouns
 - [ ] Name at least 5 colors in Ojibwe in both animate and inanimate forms
-- [ ] Explain why *manoomin* (wild rice) is animate and why that matters
+- [ ] Explain how the grammar of *manoomin* (inanimate) is different from the teaching that wild rice is a relative
 - [ ] Explain the AIS 112 connection between Anishinaabe trade networks and wampum
 
 ---
